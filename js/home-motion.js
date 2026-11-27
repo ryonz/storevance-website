@@ -1,0 +1,1 @@
+(()=>{document.querySelectorAll('.concept-motion .ring').forEach(r=>{for(let i=0;i<20;i++){const layer=document.createElement('div');layer.className='rim';layer.style.setProperty('--z',i+'px');r.append(layer)}})})();
