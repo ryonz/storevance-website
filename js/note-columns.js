@@ -2,9 +2,23 @@
   const section = document.querySelector('#columns');
   if (!section) return;
   try {
-    const response = await fetch('data/note-articles.json');
-    if (!response.ok) return;
-    const data = await response.json();
+    // Article sync commits can update independently of a Pages deployment.
+    // Fall back to the bundled snapshot if the public feed is unavailable.
+    let data;
+    for (const source of [
+      'https://raw.githubusercontent.com/ryonz/storevance-website/main/data/note-articles.json',
+      '/data/note-articles.json'
+    ]) {
+      try {
+        const response = await fetch(source, {cache: 'no-store', signal: AbortSignal.timeout(8000)});
+        if (!response.ok) throw new Error('Feed request failed');
+        const candidate = await response.json();
+        if (!Array.isArray(candidate.articles)) throw new Error('Invalid feed');
+        data = candidate;
+        break;
+      } catch { /* Try the local snapshot. */ }
+    }
+    if (!data) return;
     const grid = section.querySelector('.columns-grid');
     for (const article of (data.articles || []).slice(0, 3)) {
       if (typeof article.title !== 'string' || !/^https:\/\/note\.com\/storevance\/n\/[^/?#]+$/.test(article.url)) continue;
