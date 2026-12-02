@@ -2,6 +2,12 @@
   "account": "https://note.com/storevance",
   "articles": [
     {
+      "title": "何をつくるかを決める人と、現場で動かす人——FDEとFDPdMの違い",
+      "url": "https://note.com/storevance/n/nd5440fec93d4",
+      "image": "https://assets.st-note.com/production/uploads/images/343715191/rectangle_large_type_2_e83e857f65aef3761ec69c6ac2585207.jpeg?width=800",
+      "date": "2026-12-02T16:16:57+09:00"
+    },
+    {
       "title": "いちばん大事なルールは、人の頭の中にある——AWSのFDE責任者が書いた「デモの先」",
       "url": "https://note.com/storevance/n/n5b2b20ef9c4d",
       "image": "https://assets.st-note.com/production/uploads/images/343678923/rectangle_large_type_2_4c1c6500f190027408047c3cc5871834.jpeg?width=800",
@@ -12,12 +18,6 @@
       "url": "https://note.com/storevance/n/nbb0c7f234a7f",
       "image": "https://assets.st-note.com/production/uploads/images/343550765/rectangle_large_type_2_28d1c7633f6c8b0750e0b424b9c8e8a8.jpeg?width=800",
       "date": "2026-12-02T08:19:03+09:00"
-    },
-    {
-      "title": "AIを使う前に「AIでなくていい」と言える人——Diligentの求人に見るFDPdMの仕事",
-      "url": "https://note.com/storevance/n/nc4d8accd9152",
-      "image": "https://assets.st-note.com/production/uploads/images/343190639/rectangle_large_type_2_48fa370964d1c3cc1924726358d0c215.jpeg?width=800",
-      "date": "2026-12-01T14:24:55+09:00"
     }
   ]
 }
