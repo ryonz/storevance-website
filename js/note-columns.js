@@ -20,6 +20,7 @@
     }
     if (!data) return;
     const grid = section.querySelector('.columns-grid');
+    const fragment = document.createDocumentFragment();
     for (const article of (data.articles || []).slice(0, 3)) {
       if (typeof article.title !== 'string' || !/^https:\/\/note\.com\/storevance\/n\/[^/?#]+$/.test(article.url)) continue;
       const card = document.createElement('article');
@@ -45,9 +46,11 @@
       title.textContent = article.title;
       link.append(title);
       card.append(link);
-      grid.append(card);
+      fragment.append(card);
     }
-    if (grid.children.length) section.querySelector('.columns-empty').hidden = true;
+    if (fragment.children.length) grid.replaceChildren(fragment);
+    const empty = section.querySelector('.columns-empty');
+    if (empty && grid.children.length) empty.hidden = true;
   } catch {
     // Keep the honest empty state and direct note link when data is unavailable.
   }

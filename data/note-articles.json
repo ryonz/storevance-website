@@ -2,16 +2,22 @@
   "account": "https://note.com/storevance",
   "articles": [
     {
+      "title": "いちばん大事なルールは、人の頭の中にある——AWSのFDE責任者が書いた「デモの先」",
+      "url": "https://note.com/storevance/n/n5b2b20ef9c4d",
+      "image": "https://assets.st-note.com/production/uploads/images/343678923/rectangle_large_type_2_4c1c6500f190027408047c3cc5871834.jpeg?width=800",
+      "date": "2026-12-02T14:27:50+09:00"
+    },
+    {
+      "title": "コードを書く時間より、「何をつくるか」を説明する時間——FDE Hub「1年目の振り返り」を読んで",
+      "url": "https://note.com/storevance/n/nbb0c7f234a7f",
+      "image": "https://assets.st-note.com/production/uploads/images/343550765/rectangle_large_type_2_28d1c7633f6c8b0750e0b424b9c8e8a8.jpeg?width=800",
+      "date": "2026-12-02T08:19:03+09:00"
+    },
+    {
       "title": "AIを使う前に「AIでなくていい」と言える人——Diligentの求人に見るFDPdMの仕事",
       "url": "https://note.com/storevance/n/nc4d8accd9152",
       "image": "https://assets.st-note.com/production/uploads/images/343190639/rectangle_large_type_2_48fa370964d1c3cc1924726358d0c215.jpeg?width=800",
       "date": "2026-12-01T14:24:55+09:00"
-    },
-    {
-      "title": "最良のモデルでも、自分では動かない",
-      "url": "https://note.com/storevance/n/n4ec98137b9fa",
-      "image": "https://assets.st-note.com/production/uploads/images/342996528/rectangle_large_type_2_6ee3ebf51857abb97a868fb2d5040190.jpeg?width=800",
-      "date": "2026-12-01T08:23:43+09:00"
     }
   ]
 }

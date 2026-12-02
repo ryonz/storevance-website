@@ -1,6 +1,6 @@
 (()=>{
  const form=document.getElementById('inquiry-form');if(!form)return;
- const topic=new URLSearchParams(location.search).get('topic');if(['FDPdM','System development','Products','Other'].includes(topic)&&!form.elements.topic.value)form.elements.topic.value=topic;
+ const topic=new URLSearchParams(location.search).get('topic');if(['FDPdM','System development','Products','Other','AI development'].includes(topic)&&!form.elements.topic.value)form.elements.topic.value=topic;
  const button=document.getElementById('inquiry-submit'),status=document.getElementById('form-status');
  let busy=false,sent=false;
  const email=form.elements.email,emailError=document.getElementById('email-error');
@@ -34,7 +34,8 @@
   try{
    const response=await fetch(form.action,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data),signal:controller.signal});
    const result=await response.json();if(!response.ok||result.success!==true)throw new Error('Unconfirmed submission');
-   sent=true;announce('success');form.reset();status.focus();
+   sent=true;announce('success');window.storevanceTrack?.('generate_lead');form.reset();status.focus();
+   setTimeout(()=>location.assign('/pages/thanks?lang='+document.documentElement.lang),400);
   }catch{announce('error');status.focus();}
   finally{clearTimeout(timer);busy=false;button.disabled=sent;form.removeAttribute('aria-busy');}
  });

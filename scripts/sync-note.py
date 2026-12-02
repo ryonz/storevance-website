@@ -5,7 +5,6 @@ from pathlib import Path
 from urllib.request import Request, urlopen
 from urllib.parse import urlparse
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -49,6 +48,8 @@ def main():
         tmp = target.with_suffix('.tmp')
         tmp.write_text(rendered)
         os.replace(tmp, target)
+    import runpy
+    runpy.run_path(str(ROOT / "scripts/render-note.py"))["render"]()
     print(f"Synced {len(data['articles'])} articles")
 
 if __name__ == '__main__':
