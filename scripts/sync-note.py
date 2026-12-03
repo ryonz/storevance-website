@@ -36,7 +36,7 @@ def parse_feed(raw):
         except (ValueError, TypeError, AttributeError):
             pass
         articles.append(dict(title=title, url=url, image=image, date=date))
-    return dict(account='https://note.com/storevance', articles=articles[:3])
+    return dict(account='https://note.com/storevance', articles=articles[:6])
 
 def main():
     with urlopen(Request(FEED, headers={'User-Agent': 'STOREVANCE-Website/1.0'}), timeout=25) as response:

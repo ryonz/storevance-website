@@ -21,7 +21,7 @@
     if (!data) return;
     const grid = section.querySelector('.columns-grid');
     const fragment = document.createDocumentFragment();
-    for (const article of (data.articles || []).slice(0, 3)) {
+    for (const article of (data.articles || []).slice(0, 6)) {
       if (typeof article.title !== 'string' || !/^https:\/\/note\.com\/storevance\/n\/[^/?#]+$/.test(article.url)) continue;
       const card = document.createElement('article');
       card.className = 'column-card';

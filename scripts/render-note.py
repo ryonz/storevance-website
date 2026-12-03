@@ -8,7 +8,7 @@ ROOT=Path(__file__).resolve().parents[1]
 def render():
  data=json.loads((ROOT/'data/note-articles.json').read_text())
  cards=[]
- for a in data['articles'][:3]:
+ for a in data['articles'][:6]:
   if not a['url'].startswith('https://note.com/storevance/n/'):continue
   image=f'<img src="{escape(a["image"],quote=True)}" alt="" loading="lazy">' if a.get('image','').startswith('https://') else ''
   date=''

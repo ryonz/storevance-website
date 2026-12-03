@@ -2,6 +2,12 @@
   "account": "https://note.com/storevance",
   "articles": [
     {
+      "title": "頼まれる前に、案を持っていく——Methodの求人に見るFDPdMの仕事",
+      "url": "https://note.com/storevance/n/na7533d91896b",
+      "image": "https://assets.st-note.com/production/uploads/images/343998586/rectangle_large_type_2_c77d17f0b18d99050958aa292b4949ca.jpeg?width=800",
+      "date": "2026-12-03T08:23:55+09:00"
+    },
+    {
       "title": "何をつくるかを決める人と、現場で動かす人——FDEとFDPdMの違い",
       "url": "https://note.com/storevance/n/nd5440fec93d4",
       "image": "https://assets.st-note.com/production/uploads/images/343715191/rectangle_large_type_2_e83e857f65aef3761ec69c6ac2585207.jpeg?width=800",
@@ -18,6 +24,18 @@
       "url": "https://note.com/storevance/n/nbb0c7f234a7f",
       "image": "https://assets.st-note.com/production/uploads/images/343550765/rectangle_large_type_2_28d1c7633f6c8b0750e0b424b9c8e8a8.jpeg?width=800",
       "date": "2026-12-02T08:19:03+09:00"
+    },
+    {
+      "title": "AIを使う前に「AIでなくていい」と言える人——Diligentの求人に見るFDPdMの仕事",
+      "url": "https://note.com/storevance/n/nc4d8accd9152",
+      "image": "https://assets.st-note.com/production/uploads/images/343190639/rectangle_large_type_2_48fa370964d1c3cc1924726358d0c215.jpeg?width=800",
+      "date": "2026-12-01T14:24:55+09:00"
+    },
+    {
+      "title": "最良のモデルでも、自分では動かない",
+      "url": "https://note.com/storevance/n/n4ec98137b9fa",
+      "image": "https://assets.st-note.com/production/uploads/images/342996528/rectangle_large_type_2_6ee3ebf51857abb97a868fb2d5040190.jpeg?width=800",
+      "date": "2026-12-01T08:23:43+09:00"
     }
   ]
 }
