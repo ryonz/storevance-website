@@ -2,6 +2,18 @@
   "account": "https://note.com/storevance",
   "articles": [
     {
+      "title": "「どう届けるか」は認定できる。「何をつくるか」はどうだろう——AWSのFDE認定制度を読んで",
+      "url": "https://note.com/storevance/n/nac8faa3da5c7",
+      "image": "https://assets.st-note.com/production/uploads/images/344566147/rectangle_large_type_2_9acf66f35e414721822f40d79afc5273.jpeg?width=800",
+      "date": "2026-12-04T14:21:03+09:00"
+    },
+    {
+      "title": "見た目ではなく、使えるかどうかで「完成」を決める——電力会社の現場に入るPMの求人から",
+      "url": "https://note.com/storevance/n/nc35708a02bfa",
+      "image": "https://assets.st-note.com/production/uploads/images/344443193/rectangle_large_type_2_bd9e4d88980ecceee47af3202abf2fc6.jpeg?width=800",
+      "date": "2026-12-04T08:22:41+09:00"
+    },
+    {
       "title": "47ページの要件書が、4時間でできる通知に変わった——「月曜の朝、最初に何をしますか」という問い",
       "url": "https://note.com/storevance/n/n0f80acb26591",
       "image": "https://assets.st-note.com/production/uploads/images/344123307/rectangle_large_type_2_7160994cdf2547fd0d27d913ed3ff442.jpeg?width=800",
@@ -24,18 +36,6 @@
       "url": "https://note.com/storevance/n/n5b2b20ef9c4d",
       "image": "https://assets.st-note.com/production/uploads/images/343678923/rectangle_large_type_2_4c1c6500f190027408047c3cc5871834.jpeg?width=800",
       "date": "2026-12-02T14:27:50+09:00"
-    },
-    {
-      "title": "コードを書く時間より、「何をつくるか」を説明する時間——FDE Hub「1年目の振り返り」を読んで",
-      "url": "https://note.com/storevance/n/nbb0c7f234a7f",
-      "image": "https://assets.st-note.com/production/uploads/images/343550765/rectangle_large_type_2_28d1c7633f6c8b0750e0b424b9c8e8a8.jpeg?width=800",
-      "date": "2026-12-02T08:19:03+09:00"
-    },
-    {
-      "title": "AIを使う前に「AIでなくていい」と言える人——Diligentの求人に見るFDPdMの仕事",
-      "url": "https://note.com/storevance/n/nc4d8accd9152",
-      "image": "https://assets.st-note.com/production/uploads/images/343190639/rectangle_large_type_2_48fa370964d1c3cc1924726358d0c215.jpeg?width=800",
-      "date": "2026-12-01T14:24:55+09:00"
     }
   ]
 }
