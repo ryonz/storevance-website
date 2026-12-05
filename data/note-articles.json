@@ -2,6 +2,12 @@
   "account": "https://note.com/storevance",
   "articles": [
     {
+      "title": "最初に言われた課題は、たいてい課題の全部ではない——FDEの「最初の数週間」の記録から",
+      "url": "https://note.com/storevance/n/n303417b9ea85",
+      "image": "https://assets.st-note.com/production/uploads/images/344891241/rectangle_large_type_2_6c798b782568d905dd5bec6be6f29014.jpeg?width=800",
+      "date": "2026-12-05T08:25:11+09:00"
+    },
+    {
       "title": "「どう届けるか」は認定できる。「何をつくるか」はどうだろう——AWSのFDE認定制度を読んで",
       "url": "https://note.com/storevance/n/nac8faa3da5c7",
       "image": "https://assets.st-note.com/production/uploads/images/344566147/rectangle_large_type_2_9acf66f35e414721822f40d79afc5273.jpeg?width=800",
@@ -30,12 +36,6 @@
       "url": "https://note.com/storevance/n/nd5440fec93d4",
       "image": "https://assets.st-note.com/production/uploads/images/343715191/rectangle_large_type_2_e83e857f65aef3761ec69c6ac2585207.jpeg?width=800",
       "date": "2026-12-02T16:16:57+09:00"
-    },
-    {
-      "title": "いちばん大事なルールは、人の頭の中にある——AWSのFDE責任者が書いた「デモの先」",
-      "url": "https://note.com/storevance/n/n5b2b20ef9c4d",
-      "image": "https://assets.st-note.com/production/uploads/images/343678923/rectangle_large_type_2_4c1c6500f190027408047c3cc5871834.jpeg?width=800",
-      "date": "2026-12-02T14:27:50+09:00"
     }
   ]
 }
