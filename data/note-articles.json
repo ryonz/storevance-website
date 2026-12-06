@@ -2,6 +2,12 @@
   "account": "https://note.com/storevance",
   "articles": [
     {
+      "title": "今の手順を、そのままAIに任せない——保険のFDPdM求人にある「一つのルールにまとめる」仕事",
+      "url": "https://note.com/storevance/n/n3d6aa2faef2c",
+      "image": "https://assets.st-note.com/production/uploads/images/345527099/rectangle_large_type_2_0ca751796afa62474106c070296184e9.jpeg?width=800",
+      "date": "2026-12-06T14:21:16+09:00"
+    },
+    {
       "title": "動いていることと、正しいことは違う——AIに渡す「指示書」を書くFDEの仕事",
       "url": "https://note.com/storevance/n/n29c4bdbeda73",
       "image": "https://assets.st-note.com/production/uploads/images/345377254/rectangle_large_type_2_e6077204dd1cab9ac7b094b4c5321ead.jpeg?width=800",
@@ -30,12 +36,6 @@
       "url": "https://note.com/storevance/n/nc35708a02bfa",
       "image": "https://assets.st-note.com/production/uploads/images/344443193/rectangle_large_type_2_bd9e4d88980ecceee47af3202abf2fc6.jpeg?width=800",
       "date": "2026-12-04T08:22:41+09:00"
-    },
-    {
-      "title": "47ページの要件書が、4時間でできる通知に変わった——「月曜の朝、最初に何をしますか」という問い",
-      "url": "https://note.com/storevance/n/n0f80acb26591",
-      "image": "https://assets.st-note.com/production/uploads/images/344123307/rectangle_large_type_2_7160994cdf2547fd0d27d913ed3ff442.jpeg?width=800",
-      "date": "2026-12-03T14:27:36+09:00"
     }
   ]
 }
