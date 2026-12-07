@@ -3,9 +3,9 @@
 > 新規事業の構想整理・要件定義から、AIを活用したシステム開発まで伴走するITパートナー。代表：奥部諒。相談無料、開発は規模に応じて個別見積もり。
 
 ## サービス
-- [FDPdM](https://storevance.com/fdpdm): 顧客の現場で要件と実行をつなぐ支援
+- [中小企業向けAI推進室](https://storevance.com/ai-office): 外部AI担当として助言・体制構築・実装と定着まで
+- [FDPdM × FDE](https://storevance.com/fdpdm): 現場の課題整理・要件定義からシステム開発・導入・改善まで一体で支援
 - [新規事業](https://storevance.com/new-business): 構想からMVPと検証まで
-- [システム開発](https://storevance.com/system-development): 中小企業の業務改善とプロダクト開発
 - [AI開発](https://storevance.com/ai-development): 1業務からAI導入を検証
 - [料金](https://storevance.com/pricing): 個別見積もりの考え方
 

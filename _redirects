@@ -10,3 +10,7 @@
 /pages/services.html /services 301
 /pages/news /news 301
 /pages/news.html /news 301
+
+# Unified embedded product and engineering service
+/system-development /fdpdm 301
+/system-development.html /fdpdm 301
