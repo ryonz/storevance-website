@@ -1,0 +1,38 @@
+/* Shared photo-led service introductions and accessible HTML diagrams. */
+.service-detail .service-hero-rich{max-width:none;display:grid;grid-template-columns:1.12fr 1fr;gap:48px;align-items:center;padding-bottom:80px}
+.service-detail .service-hero-rich h1{font-size:clamp(30px,3.3vw,46px);line-height:1.4;margin:0 0 24px}
+.service-hero-copy>p:not(.eyebrow){font-size:16px;line-height:1.9;color:#46554d}
+.service-hero-copy .eyebrow{font-size:11px;letter-spacing:.1em}
+.service-hero-copy .consultation-button{font-size:15px;padding:16px 24px}
+.service-hero-copy .consultation-policy,.service-hero-copy .cta-note{font-size:13px!important}
+.service-hero-visual{margin:0;min-width:0;position:relative;background:#edf1ee}
+.service-hero-visual img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover}
+.service-hero-visual figcaption{padding:23px 25px;background:#152c25;color:#fff}
+.service-hero-visual figcaption span{display:block;font:11px/1.6 Arial,sans-serif;letter-spacing:.15em;color:#d0ded6;margin-bottom:9px}
+.service-hero-visual figcaption strong{font-size:20px;line-height:1.6;display:block}
+.service-infographic{padding:56px 0 64px}
+.visual-pipeline{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px;padding:0;list-style:none;margin:32px 0 0}
+.visual-pipeline li{position:relative;padding:24px 20px;background:#f0f4f8;border-top:3px solid #456782;min-width:0}
+.visual-pipeline li:nth-child(2){background:#f4f1ec;border-color:#9b7c57}
+.visual-pipeline li:nth-child(3){background:#f0edf5;border-color:#7a668e}
+.visual-pipeline li:nth-child(4){background:#edf4f0;border-color:#34745c}
+.visual-pipeline li:not(:last-child):after{content:'→';position:absolute;right:-23px;top:44%;font-size:21px;color:#63746c}
+.visual-step{display:block;font:12px/1.5 Arial,sans-serif;letter-spacing:.1em;color:#53665f;margin-bottom:20px}
+.service-detail .visual-pipeline h3{font-size:19px;margin-bottom:12px;color:#16231c}
+.service-detail .visual-pipeline p{font-size:14px;line-height:1.85;margin:0;color:#46544d}
+.service-detail .visual-caption{font-size:13px;color:#56665d;line-height:1.9;margin:22px 0 0}
+.team-bridge{display:grid;grid-template-columns:1fr .65fr 1fr;align-items:stretch;gap:20px;margin-top:32px}
+.team-bridge article{padding:28px;background:#f0f4f8;border:1px solid #ccd9e2;border-radius:12px}
+.team-bridge article:last-child{background:#edf5f0;border-color:#bbd7c8}
+.service-detail .team-bridge h3{font-size:21px}
+.team-bridge p{font-size:14px;color:#46544d}
+.team-bridge .diagram-label{font:12px/1.5 Arial,sans-serif;letter-spacing:.09em;margin:0 0 24px;color:#465e53}
+.bridge-center{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.bridge-center>span{font:42px Arial;color:#2c6b51}.bridge-center strong{font-size:17px;line-height:1.6}.bridge-center p{font-size:12px}
+.service-detail .embedded-diagram{background:radial-gradient(ellipse at 25% 50%,#e9eff8,transparent 65%),radial-gradient(ellipse at 75% 50%,#e6f2eb,transparent 65%),#fafcfc;border-radius:12px;padding:48px 32px}
+.service-detail .diagram-core{background:#fff;border-color:#9bb8aa;box-shadow:0 12px 35px #1d483310}
+.service-detail .diagram-party{background:#f2f5f8;border-color:#c8d5df}
+.service-detail .workflow-visual,.service-detail .quality-diagram{box-shadow:0 12px 35px #1d483308}
+.service-detail .product-feature{gap:48px}.service-detail .product-feature img{border-radius:8px;box-shadow:0 14px 40px #152c2512}
+@media(max-width:950px){.service-detail .service-hero-rich{grid-template-columns:1fr;gap:32px}.service-hero-visual img{aspect-ratio:16/9}.service-hero-copy{max-width:760px}.visual-pipeline{grid-template-columns:1fr 1fr;gap:24px}.visual-pipeline li:after{display:none}.team-bridge{grid-template-columns:1fr}.bridge-center>span{transform:rotate(90deg)}.bridge-center{padding:8px}.service-hero-visual{max-width:760px}}
+@media(max-width:600px){.service-detail .service-hero-rich{padding-bottom:44px}.service-hero-visual img{aspect-ratio:4/3}.service-detail .service-hero-rich h1{font-size:30px}.service-hero-visual figcaption{padding:20px}.service-hero-visual figcaption strong{font-size:18px}.visual-pipeline{grid-template-columns:1fr;gap:22px}.visual-pipeline li{padding:22px}.visual-pipeline li:not(:last-child):after{display:block;content:'↓';top:auto;bottom:-24px;right:calc(50% - 8px);font-size:18px}.visual-step{margin-bottom:12px}.service-infographic{padding:40px 0}.service-detail .embedded-diagram{padding:28px 18px}.team-bridge article{padding:24px}}
