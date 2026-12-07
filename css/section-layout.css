@@ -1,0 +1,39 @@
+/* Use spacing and surface grouping rather than decorative divider rules. */
+.home-section,.service-section,.representative-profile,.service-faq,.service-faq details,
+.process-grid article,.legal-body .article,.privacy-article,.metric-row,
+.development-comparison .comparison-note,dd{border-top:0;border-bottom:0}
+.editorial-kicker:after{display:none}
+.text-link,.detail-link,.business-overview-link{border-bottom:0;text-decoration:none}
+.text-link:hover,.detail-link:hover{text-decoration:underline;text-underline-offset:5px}
+.detail-card,.service-options article,.embedded-diagram,.diagram-core,.diagram-party,
+.example-grid,.workflow-visual,.metric-diagram,.quality-diagram,.product-panel,
+.development-comparison,.compare-panel,.compare-panel.ai-assisted,.team-bridge article,
+.team-bridge article:last-child{border:0}
+.visual-pipeline li,.visual-pipeline li:nth-child(2),.visual-pipeline li:nth-child(3),.visual-pipeline li:nth-child(4){border-top:0;border-radius:16px}
+.seo-flow li,.seo-flow li:last-child,.seo-flow li>span,.flow-output,.worksheet li{border:0}
+.table-scroll table,.table-scroll th,.table-scroll td,.ai-plan-table-wrap,
+.ai-plan-table th,.ai-plan-table td,.ai-plan-table thead th,
+.ai-plan-table thead th:first-child,.ai-plan-table thead th:nth-child(3),
+.ai-plan-table thead th:nth-child(4){border:0}
+.ai-plan-table tbody tr:nth-child(even)>*,.table-scroll tbody tr:nth-child(even)>*{background:#18251f08}
+.ai-plan-table thead th{padding-top:28px;padding-bottom:28px}
+.ai-plan-table thead th:first-child,.ai-plan-table tbody th{background:#ffffff}
+/* Service pages have their own landing-page rhythm. */
+.service-detail{padding-bottom:90px}
+.service-detail .service-hero-rich{padding-bottom:84px;gap:56px}
+.service-detail .service-hero-visual{border-radius:24px;overflow:hidden}
+.service-detail>.service-section{margin-top:28px;margin-bottom:28px;padding:56px 40px;background:#ffffff;border-radius:24px}
+.service-detail>.service-section h2{max-width:850px;margin-bottom:32px}
+.service-detail>.service-infographic{background:transparent;padding:40px 0}
+.service-detail .detail-grid{gap:28px}
+.service-detail .detail-card{background:#18251f05;border-radius:18px;padding:30px}
+.service-detail .embedded-diagram{background:#18251f05}
+.service-detail .diagram-party,.service-detail .diagram-core{border:0;background:#ffffff}
+.service-detail .service-faq details{background:#ffffff;border-radius:16px;padding:20px 26px;margin-bottom:14px}
+.service-detail .service-cta{background:#176b4d;color:#ffffff;padding:64px 32px;margin-top:72px}
+.service-detail .service-cta h2,.service-detail .service-cta p{color:#ffffff}
+.service-detail .service-cta a.consultation-button{background:#ffffff;color:#176b4d;box-shadow:none}
+.service-detail .service-cta a.consultation-button:hover{background:#ffffff;color:#18251f}
+.service-detail .service-section:last-child:has(a.consultation-button){text-align:center;padding:64px 32px}
+@media(max-width:950px){.service-detail .service-hero-rich{gap:32px}.service-detail>.service-section{padding:40px 26px}.service-detail>.service-infographic{padding:30px 0}}
+@media(max-width:600px){.service-detail{padding-bottom:60px}.service-detail .service-hero-rich{padding-bottom:40px}.service-detail>.service-section{padding:30px 20px;margin:20px 0;border-radius:20px}.service-detail>.service-infographic{padding:24px 0}.service-detail .detail-card{padding:24px}.service-detail .service-cta{padding:40px 22px;margin-top:40px}.service-detail .service-section:last-child:has(a.consultation-button){padding:40px 22px}.service-detail .service-faq details{padding:18px 20px}}
