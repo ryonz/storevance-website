@@ -34,7 +34,16 @@
   try{
    const response=await fetch(form.action,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data),signal:controller.signal});
    const result=await response.json();if(!response.ok||result.success!==true)throw new Error('Unconfirmed submission');
-   sent=true;announce('success');window.storevanceTrack?.('generate_lead');form.reset();status.focus();
+   sent=true;announce('success');
+   // Count only confirmed submissions; never include contact form values.
+   // Analytics failures must not turn a successful inquiry into an error.
+   try{window.storevanceTrack?.('generate_lead');}catch{}
+   try{
+    if(location.hostname==='storevance.com'){
+     window.oaiq?.('measure','custom',{type:'custom'},{custom_event_name:'contact'});
+    }
+   }catch{}
+   form.reset();status.focus();
    setTimeout(()=>location.assign('/pages/thanks?lang='+document.documentElement.lang),400);
   }catch{announce('error');status.focus();}
   finally{clearTimeout(timer);busy=false;button.disabled=sent;form.removeAttribute('aria-busy');}
