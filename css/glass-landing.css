@@ -1,0 +1,94 @@
+/* Optical glass direction: white, slate, restrained cobalt. */
+.glass-landing{--lp-ink:#202b36;--lp-muted:#56616d;--lp-wash:#f3f5f7;--lp-accent:#253b50;--lp-hover:#152b41}
+.glass-landing .search-lp{width:min(1440px,calc(100% - 48px));padding-top:100px}
+.glass-landing .lp-hero{isolation:isolate;position:relative;display:flex;min-height:650px;padding:80px 6%;overflow:hidden;border-radius:8px;background:#526574;box-shadow:0 32px 65px -42px #30495c88;box-sizing:border-box}
+.glass-landing .lp-hero-image{position:absolute;inset:0;z-index:-2;overflow:hidden}
+.glass-landing .lp-hero-image img{width:100%;height:100%;border-radius:0;object-fit:cover;object-position:center;aspect-ratio:auto;animation:glass-arrive 4.8s ease-out both}
+.glass-landing .lp-hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(25,44,60,.58),rgba(25,44,60,.25) 45%,transparent 72%);pointer-events:none}
+.glass-landing .lp-hero-copy{width:51%;max-width:620px;animation:copy-arrive .9s .12s both}
+.glass-landing .lp-hero h1{color:white;font-size:clamp(36px,3.5vw,53px);line-height:1.4;letter-spacing:-.045em;margin:25px 0}
+.glass-landing .lp-hero .lp-service-name{font-size:14px;letter-spacing:.06em;color:#fff;font-weight:500}
+.glass-landing .lp-hero .lp-lead{color:#fff;max-width:430px;font-size:15px;line-height:1.9}
+.glass-landing .lp-hero .lp-caption{color:#fff;font-size:12px}
+.glass-landing .lp-actions{align-items:flex-start;flex-direction:column;gap:13px;margin-top:32px}
+.glass-landing .lp-button{background:#253b50;color:#fff;box-shadow:0 8px 24px -12px #152b4170;border:0}
+.glass-landing .lp-hero .lp-button{background:#fff;color:#263747;box-shadow:0 8px 24px -12px #18263399}
+.glass-landing .lp-hero .lp-button:hover{background:#edf3f8;transform:translateY(-2px)}
+.glass-landing .lp-section{width:min(1120px,calc(100% - 96px));margin:0 auto;padding:100px 0;box-sizing:border-box}
+.glass-landing .lp-eyebrow{display:block;font-size:11px;font-weight:600;letter-spacing:.19em;color:#5c6c7d;line-height:1.5;margin-bottom:28px;grid-column:1/-1}
+.glass-landing .lp-intro,.glass-landing .lp-evidence,.glass-landing .lp-faq{column-gap:70px;row-gap:0}
+.glass-landing .lp-intro h2{font-weight:500;font-size:clamp(29px,2.8vw,40px)}
+.glass-landing .lp-concerns{gap:9px;margin-top:25px}
+.glass-landing .lp-concerns li{background:#f0f3f6;color:#3c4b5b;font-size:13px;border-radius:20px}
+.glass-landing .lp-scope{width:100%;padding:72px max(48px,calc((100% - 1120px)/2));border-radius:8px;background:radial-gradient(ellipse at 90% 0,#e5edf4,transparent 70%),#f4f6f8}
+.glass-landing .lp-scope h2{font-weight:500}
+.glass-landing .lp-support-grid{gap:22px;margin-top:40px}
+.glass-landing .lp-support-grid article{background:rgba(255,255,255,.88);padding:36px 28px;border-radius:18px;box-shadow:0 15px 42px -30px #364d6555;transition:transform .3s,box-shadow .3s}
+.glass-landing .lp-support-grid article:hover{transform:translateY(-4px);box-shadow:0 19px 44px -28px #364d6560}
+.glass-landing .lp-support-grid h3{font-size:21px;line-height:1.6;min-height:3.2em}
+.glass-landing .lp-support-grid p{font-size:15px}
+.glass-landing .lp-support-grid .lp-deliverable{padding:16px 0 0;margin-top:12px;color:#344a5e;font-size:12px;line-height:1.9}
+.glass-landing .lp-process ol{gap:32px;margin:42px 0 26px}
+.glass-landing .lp-process li{padding:8px 12px 8px 0}
+.glass-landing .lp-step{width:62px;height:62px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:21px;background:radial-gradient(circle at 28% 22%,#fff 12%,#dbe5ee 64%,#adbfd0);box-shadow:inset -4px -6px 14px #8397ae25,0 12px 25px -19px #21374f66;color:#304760;margin-bottom:25px}
+.glass-landing .lp-evidence{padding:52px;background:linear-gradient(115deg,#edf2f7,#f9fafb);border-radius:18px}
+.glass-landing .lp-evidence h2{font-size:32px;font-weight:500}
+.glass-landing .lp-faq details{background:#f5f7f9;border-radius:14px;padding:25px 28px}
+.glass-landing .lp-faq summary{font-size:16px}
+.glass-landing .lp-closing{width:100%;padding:76px 30px;border-radius:8px;background:radial-gradient(ellipse at 70% 0%,#d9e6f3,transparent 70%),#f1f5f8;margin-bottom:35px}
+.glass-landing .lp-closing h2{font-weight:500}
+.glass-landing .lp-source{font-size:11px}
+.glass-landing .lp-source a{color:#596877}
+.lp-reveal{transition:opacity .7s ease,transform .7s ease}
+.lp-reveal-pending{opacity:0;transform:translateY(18px)}
+@keyframes glass-arrive{from{transform:scale(1.055) translateX(9px)}to{transform:scale(1) translateX(0)}}
+@keyframes copy-arrive{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+@media(min-width:1500px){.glass-landing .lp-hero{min-height:720px}}
+@media(max-width:1050px){.glass-landing .lp-hero{min-height:590px;padding:60px 5%}.glass-landing .lp-hero-copy{width:57%}.glass-landing .lp-hero h1{font-size:36px}.glass-landing .lp-section{width:calc(100% - 64px)}.glass-landing .lp-scope,.glass-landing .lp-closing{width:100%}.glass-landing .lp-scope{padding:60px 32px}.glass-landing .lp-support-grid{gap:14px}.glass-landing .lp-support-grid article{padding:28px 20px}.glass-landing .lp-support-grid h3{font-size:18px}}
+@media(max-width:700px){.glass-landing .search-lp{width:calc(100% - 24px);padding-top:88px}.glass-landing .lp-hero{min-height:720px;padding:36px 26px 300px;align-items:flex-start;border-radius:6px}.glass-landing .lp-hero-copy{width:100%;max-width:none}.glass-landing .lp-hero-image img{object-position:70% bottom;object-fit:cover}.glass-landing .lp-hero:after{background:linear-gradient(180deg,#314d65e8 0%,#314d65cd 42%,#314d6510 82%)}.glass-landing .lp-hero h1{font-size:32px;margin:20px 0;line-height:1.45}.glass-landing .lp-hero .lp-lead{font-size:14px}.glass-landing .lp-actions{margin-top:24px;align-items:stretch}.glass-landing .lp-section{width:calc(100% - 28px);padding:60px 0}.glass-landing .lp-intro,.glass-landing .lp-evidence,.glass-landing .lp-faq{grid-template-columns:1fr;gap:0}.glass-landing .lp-eyebrow{margin-bottom:22px}.glass-landing .lp-scope,.glass-landing .lp-closing{width:100%;padding:40px 22px}.glass-landing .lp-support-grid{grid-template-columns:1fr;gap:18px}.glass-landing .lp-support-grid article{padding:28px}.glass-landing .lp-support-grid h3{min-height:0;font-size:20px}.glass-landing .lp-process ol{grid-template-columns:1fr;gap:25px}.glass-landing .lp-process li{display:grid;grid-template-columns:55px 1fr;gap:8px 18px;padding:0}.glass-landing .lp-step{width:48px;height:48px;font-size:17px;grid-row:1/3;margin:0}.glass-landing .lp-evidence{padding:30px 24px}.glass-landing .lp-evidence h2{font-size:27px}.glass-landing .lp-faq details{padding:22px}.glass-landing .lp-closing h2{font-size:28px}}
+@media(prefers-reduced-motion:reduce){.glass-landing *, .glass-landing *:before,.glass-landing *:after{animation:none!important;transition:none!important}.lp-reveal-pending{opacity:1;transform:none}}
+/* Current landscape and plain-language service distinctions. */
+.glass-landing .lp-current .lp-date{font-size:12px;color:#65717e;margin:-12px 0 20px}
+.glass-landing .lp-current-lead{max-width:750px}
+.glass-landing .lp-current-grid,.glass-landing .lp-ai-map-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:36px}
+.glass-landing .lp-current-grid article{padding:28px;background:#f3f6f8;border-radius:16px}
+.glass-landing .lp-current-grid h3,.glass-landing .lp-ai-map-grid h3{font-size:20px;line-height:1.65}
+.glass-landing .lp-current-grid p,.glass-landing .lp-ai-map-grid p{font-size:15px}
+.glass-landing .lp-current-takeaway{font-size:17px;color:#293b4b;margin-top:30px;font-weight:600;max-width:900px}
+.glass-landing .lp-reference-links{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:24px;font-size:11px;line-height:1.8;color:#526579}
+.glass-landing .lp-reference-links a{text-decoration:underline;text-underline-offset:4px}
+.glass-landing .lp-ai-map{padding-top:20px}
+.glass-landing .lp-ai-map-grid article{background:linear-gradient(145deg,#eef3f7,#fafbfc);padding:32px 28px;border-radius:16px}
+.glass-landing .lp-ai-map-grid .lp-term{font-size:26px;font-weight:600;color:#304a62;letter-spacing:.03em;margin-bottom:24px}
+.glass-landing .lp-ai-map-grid .lp-map-foot{font-size:12px;color:#3c5064;margin-top:24px;font-weight:600}
+@media(max-width:850px){.glass-landing .lp-current-grid,.glass-landing .lp-ai-map-grid{grid-template-columns:1fr}.glass-landing .lp-current-grid article,.glass-landing .lp-ai-map-grid article{padding:26px}.glass-landing .lp-current-grid h3,.glass-landing .lp-ai-map-grid h3{font-size:19px;margin-bottom:12px}.glass-landing .lp-ai-map-grid .lp-term{margin-bottom:14px}}
+.glass-landing .lp-fit{padding-top:30px;scroll-margin-top:100px}
+.glass-landing .lp-fit-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:36px}
+.glass-landing .lp-fit-grid article{padding:30px 26px;background:#f3f6f8;border-radius:16px}
+.glass-landing .lp-fit-grid h3{font-size:20px;line-height:1.65}
+.glass-landing .lp-fit-grid p{font-size:15px}
+.glass-landing .lp-fit-start{margin-top:30px;max-width:900px}
+.glass-landing .lp-fit-start h3{font-size:18px;margin-bottom:12px}
+.glass-landing .lp-fit-start p{font-size:15px}
+@media(max-width:850px){.glass-landing .lp-fit-grid{grid-template-columns:1fr;gap:16px}.glass-landing .lp-fit-grid article{padding:26px}.glass-landing .lp-fit-grid h3{font-size:19px;margin-bottom:12px}}
+.glass-landing #ai-map-heading{max-width:920px;text-wrap:balance;scroll-margin-top:110px}
+.glass-landing .lp-map-graphic{margin:-8px -10px 22px}
+.glass-landing .lp-map-graphic img{display:block;width:100%;height:auto;aspect-ratio:12/7;object-fit:contain}
+.glass-landing .lp-ai-map-grid .lp-term{margin-bottom:18px}
+@media(max-width:850px){.glass-landing .lp-map-graphic{max-width:340px;margin:0 auto 20px}}
+.glass-landing .lp-pricing{scroll-margin-top:100px}
+.glass-landing .lp-setup{display:flex;align-items:center;gap:18px 30px;flex-wrap:wrap;background:#f1f5f8;padding:25px 30px;border-radius:16px;margin:30px 0 24px}
+.glass-landing .lp-setup strong{font-size:32px;color:#253b50;letter-spacing:-.03em}
+.glass-landing .lp-setup strong span{font-size:16px;margin-left:5px}
+.glass-landing .lp-tax{font-size:12px;color:#627182}
+.glass-landing .lp-plan-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.glass-landing .lp-plan-grid article{display:flex;flex-direction:column;background:linear-gradient(145deg,#edf3f8,#f9fafb);border-radius:18px;padding:32px 26px}
+.glass-landing .lp-plan-grid h3{font-size:21px;line-height:1.5;margin-bottom:14px}
+.glass-landing .lp-plan-desc{font-size:14px;min-height:3.8em}
+.glass-landing .lp-plan-price{font-size:clamp(30px,3.1vw,44px);line-height:1.4;color:#253b50;letter-spacing:-.04em;font-weight:700;margin-top:24px}
+.glass-landing .lp-plan-price span{font-size:16px;letter-spacing:0;margin-left:5px}
+.glass-landing .lp-plan-grid ul{padding:0;list-style:none;margin:26px 0 30px;display:grid;gap:12px;font-size:14px;color:#354b5f}
+.glass-landing .lp-plan-grid .lp-button{margin-top:auto;font-size:14px;padding:14px 16px}
+@media(max-width:850px){.glass-landing .lp-plan-grid{grid-template-columns:1fr;gap:18px}.glass-landing .lp-plan-desc{min-height:0}.glass-landing .lp-plan-grid article{padding:28px}.glass-landing .lp-plan-price{font-size:40px}.glass-landing .lp-setup{padding:24px;gap:12px 20px}.glass-landing .lp-setup .lp-tax{width:100%}}
+.glass-landing .lp-map-graphic{margin:-6px -8px 24px;border-radius:12px;overflow:hidden}
+.glass-landing .lp-map-graphic img{aspect-ratio:3/2;object-fit:cover}

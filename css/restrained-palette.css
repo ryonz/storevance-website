@@ -1,0 +1,28 @@
+/* Local review: neutral surfaces, with green reserved for selection and primary actions. */
+body{color:#202322}
+.page{background:#f7f7f7}
+header{border-color:#e7e7e7;box-shadow:0 5px 18px #0000000b}
+nav a:hover,nav summary:hover{color:#202322}
+.business-links a:hover{background:#f3f3f3}
+.business-overview .business-overview-link{background:#202322;color:#fff;box-shadow:none}
+.business-overview-card>a:hover .business-overview-link,.business-overview-card>a:focus-visible .business-overview-link{background:#45484a}
+.search-service-card{background:#f4f4f4;color:#202322}
+.service-category-tabs button{background:#fff;color:#202322}
+.service-category-tabs button:hover{background:#fff}
+.service-category-tabs button[aria-selected=true]{background:#202322;color:#fff;box-shadow:0 3px 10px #00000016}
+.search-service-areas strong,.service-panel-heading,.business-overview-copy h3{color:#202322}
+.service-hero-visual figcaption{background:#202322;color:#fff}
+.service-detail .service-cta{background:#f3f3f3;color:#202322}
+.service-detail .service-cta h2,.service-detail .service-cta p{color:#202322}
+.service-detail .service-cta a.consultation-button{background:#176b4d;color:#fff}
+.service-detail .service-cta a.consultation-button:hover{background:#10553c;color:#fff}
+.status,.status.upcoming{background:#f2f2f2;color:#444;border-color:transparent}
+.text-link,.product-coming-soon,.flow-outcome,.section-english{color:#45484a}
+.flow-node,.engagement-flow li:first-child .flow-node{background:#f1f1f1;color:#202322;border:0}
+.engagement-flow li:not(:last-child):after{background:#c9c9c9}
+.engagement-flow li:not(:last-child):before{border-color:#a2a2a2}
+.service-detail .ai-plan-table thead th{background:#202322;color:#fff}
+.service-detail .ai-plan-table thead th:first-child{background:#fff;color:#202322}
+.service-detail .ai-plan-table tbody tr:nth-child(even)>*{background:#f4f4f4}
+.price-amount strong,.price-amount>span,.price-custom{color:#202322}
+.service-detail .ai-table-hint{color:#45484a}

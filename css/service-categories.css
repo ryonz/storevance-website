@@ -1,0 +1,54 @@
+/* Local proposal: category selection keeps the service details in place. */
+.business-overview{grid-template-columns:minmax(260px,.85fr) minmax(0,1.8fr);gap:clamp(28px,4vw,60px)}
+.service-category-hint{font-size:13px;line-height:1.7;color:#18251f;margin:28px 0 14px}
+.service-category-tabs{display:grid;gap:12px}
+.service-category-tabs[hidden],.service-category-panel[hidden]{display:none!important}
+.service-category-tabs button{display:grid;grid-template-columns:22px minmax(0,1fr);align-items:center;gap:10px;width:100%;padding:21px 18px;border:0;border-radius:14px;background:#f3f5f4;color:#18251f;text-align:left;font:inherit;cursor:pointer;transition:background .2s,color .2s}
+.service-category-tabs button:hover{background:#e8eeeb}
+.service-category-tabs button[aria-selected=true]{background:#176b4d;color:#fff}
+.service-category-tabs strong{display:block;font-size:17px;font-weight:700;line-height:1.5}
+.service-category-tabs small{display:block;margin-top:5px;font-size:12px;line-height:1.6;color:inherit;opacity:.85}
+.service-category-number{align-self:start;padding-top:3px;font:12px/1.5 Arial,sans-serif;opacity:.7}
+.service-category-tabs button:focus-visible,.service-category-panel:focus-visible{outline:3px solid #176b4d;outline-offset:5px}
+.service-category-content{min-width:0}
+.service-category-panel{scroll-margin-top:100px}
+.service-category-panel+.service-category-panel{margin-top:48px}
+.service-category-content.is-interactive .service-category-panel{margin-top:0;animation:service-panel-in .28s ease-out}
+.service-panel-heading{font-size:16px;line-height:1.6;margin:0 0 22px;color:#18251f}
+.service-category-content .business-overview-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.service-category-content .business-overview-card{min-width:0}
+.service-category-content .business-overview-image img{border-radius:14px;aspect-ratio:4/3}
+.service-category-content .business-overview-copy h3{font-size:20px}
+.search-service-card{padding:clamp(24px,3vw,40px);background:#f3f5f4;border-radius:18px;color:#18251f}
+.search-service-eyebrow{font-size:13px;font-weight:700;margin:0 0 18px}
+.search-service-card h4{font-size:clamp(24px,2.7vw,36px);line-height:1.4;letter-spacing:-.03em;margin:0 0 20px}
+.search-service-card>p:not(.search-service-eyebrow){font-size:15px;line-height:1.9;margin:0}
+.search-service-areas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:28px 0}
+.search-service-areas>div{background:#fff;border-radius:12px;padding:18px 14px}
+.search-service-areas strong{font-size:19px;color:#176b4d}
+.search-service-areas p{font-size:13px;line-height:1.8;margin:10px 0 0}
+.search-service-card .consultation-button{font-size:14px;min-height:48px;padding:13px 22px}
+@keyframes service-panel-in{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+@media(min-width:1001px){.service-category-content.is-interactive{min-height:610px}}
+@media(max-width:1000px){.business-overview{grid-template-columns:1fr;gap:28px}.service-category-tabs{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.services-editorial-intro{max-width:none}.service-category-tabs button{padding:18px 14px;grid-template-columns:1fr}.service-category-number{display:none}.service-category-tabs strong{font-size:16px}.service-category-tabs small{display:none}.service-category-hint{margin-top:20px}}
+@media(max-width:600px){.service-category-tabs{grid-template-columns:1fr;gap:8px}.service-category-tabs button{min-height:58px;padding:15px 18px}.service-category-tabs strong{font-size:16px}.service-category-content .business-overview-grid{grid-template-columns:1fr;gap:32px}.service-panel-heading{margin-bottom:16px}.search-service-areas{grid-template-columns:1fr;gap:10px}.search-service-areas>div{display:grid;grid-template-columns:64px 1fr;gap:12px;align-items:start;padding:16px}.search-service-areas p{margin:0}.search-service-card .consultation-button{width:100%;text-align:center}}
+@media(prefers-reduced-motion:reduce){.service-category-content.is-interactive .service-category-panel{animation:none}.service-category-tabs button{transition:none}}
+@media print{.service-category-tabs{display:none}.service-category-panel[hidden]{display:block!important}.service-category-panel+.service-category-panel{margin-top:32px}}
+
+/* Service links use text only; category selection is shown by its fill. */
+.business-overview .business-overview-link:after{content:none;display:none}
+/* A clear button treatment within each service card's existing link. */
+.business-overview .business-overview-link{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:12px 24px;border:0;border-radius:999px;background:#176b4d;color:#fff;font-size:14px;font-weight:700;line-height:1.5;transition:background .2s}
+.business-overview-card>a:hover .business-overview-link,.business-overview-card>a:focus-visible .business-overview-link{background:#18251f}
+@media(prefers-reduced-motion:reduce){.business-overview .business-overview-link{transition:none}}
+.business-overview .business-overview-link{display:flex;width:fit-content;margin-left:auto}
+/* Category buttons: centered labels, clear affordance, restrained feedback. */
+.service-category-tabs{padding:8px;background:#f4f4f4;border-radius:22px;gap:8px}
+.service-category-tabs button{display:flex;justify-content:center;align-items:center;min-height:104px;padding:20px 16px;text-align:center;border-radius:16px;box-shadow:0 2px 8px #00000009;transition:background .18s,color .18s,box-shadow .18s,transform .18s}
+.service-category-number{display:none}
+.service-category-tabs strong{font-size:17px;line-height:1.5}
+.service-category-tabs small{display:block;font-size:12px;line-height:1.6;margin-top:7px;opacity:.8}
+.service-category-tabs button:active{transform:translateY(1px);box-shadow:none}
+@media(hover:hover){.service-category-tabs button:hover{transform:translateY(-2px);box-shadow:0 5px 14px #00000012}}
+@media(max-width:600px){.service-category-tabs button{min-height:86px;padding:16px}.service-category-tabs strong{font-size:16px}.service-category-tabs small{margin-top:4px}}
+@media(prefers-reduced-motion:reduce){.service-category-tabs button{transition:none;transform:none!important}}

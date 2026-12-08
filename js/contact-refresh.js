@@ -1,6 +1,6 @@
 (()=>{
  const form=document.getElementById('inquiry-form');if(!form)return;
- const topic=new URLSearchParams(location.search).get('topic');if(['FDPdM','System development','Products','Other','AI development','AI Office'].includes(topic)&&!form.elements.topic.value)form.elements.topic.value=topic;
+ const topic=new URLSearchParams(location.search).get('topic');if(['FDPdM','System development','Products','Other','AI development','AI Office','ChatGPT Ads','AIO LLMO'].includes(topic)&&!form.elements.topic.value)form.elements.topic.value=topic;
  const button=document.getElementById('inquiry-submit'),status=document.getElementById('form-status');
  let busy=false,sent=false;
  const email=form.elements.email,emailError=document.getElementById('email-error');
