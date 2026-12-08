@@ -71,3 +71,6 @@ header{position:fixed;top:18px;left:50%;transform:translateX(-50%);margin:0;z-in
 a.consultation-button,.page-main a.consultation-button{display:inline-flex;align-items:center;justify-content:center;gap:10px;box-sizing:border-box;min-height:54px;max-width:100%;padding:15px 28px;margin-top:24px;border:1px solid #176b4d;border-radius:999px;background:#176b4d;color:#fff;font-size:15px;font-weight:700;line-height:1.5;text-align:center;text-decoration:none;box-shadow:0 4px 12px #153e2410;transition:background .18s,box-shadow .18s}
 a.consultation-button:hover{background:#10553c;box-shadow:0 6px 18px #153e2424}a.consultation-button:focus-visible{outline:3px solid #40966e;outline-offset:4px}
 @media(max-width:550px){a.consultation-button,.page-main a.consultation-button{width:100%;padding:15px 18px;font-size:14px}}
+
+/* Align the desktop GNB with the language controls at the right. */
+header nav{justify-content:flex-end}
