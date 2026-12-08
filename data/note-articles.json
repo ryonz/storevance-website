@@ -2,6 +2,18 @@
   "account": "https://note.com/storevance",
   "articles": [
     {
+      "title": "「AIファーストにしたい」は、まだ課題ではない——AtlassianのFDPdM求人にある「コードを書く前」の仕事",
+      "url": "https://note.com/storevance/n/nc09657deeda0",
+      "image": "https://assets.st-note.com/production/uploads/images/346508968/rectangle_large_type_2_0533487851c70e03439581bd0110dfc6.jpeg?width=800",
+      "date": "2026-12-08T14:28:55+09:00"
+    },
+    {
+      "title": "一文で言えないものは、まだつくらない——AnthropicのFDEチームが公開した「アイデアから本番まで」の手順",
+      "url": "https://note.com/storevance/n/n21c4482b1663",
+      "image": "https://assets.st-note.com/production/uploads/images/346378393/rectangle_large_type_2_cb261b1e67a3cc941fa05cc0fd4f4b4f.jpeg?width=800",
+      "date": "2026-12-08T08:25:01+09:00"
+    },
+    {
       "title": "設計ツールを開く前に、「時間がどこで消えているか」を聞く——Gleanが業界別に出したFDPdM求人から",
       "url": "https://note.com/storevance/n/na5123b51f36c",
       "image": "https://assets.st-note.com/production/uploads/images/346036306/rectangle_large_type_2_9e63c2067167e27503a1d73e84cf0d01.jpeg?width=800",
@@ -24,18 +36,6 @@
       "url": "https://note.com/storevance/n/n29c4bdbeda73",
       "image": "https://assets.st-note.com/production/uploads/images/345377254/rectangle_large_type_2_e6077204dd1cab9ac7b094b4c5321ead.jpeg?width=800",
       "date": "2026-12-06T08:22:11+09:00"
-    },
-    {
-      "title": "頼まれごとを、その場で分けて話せるか——FDEの面接にある「分解ラウンド」から",
-      "url": "https://note.com/storevance/n/n3d99aca4093f",
-      "image": "https://assets.st-note.com/production/uploads/images/345030879/rectangle_large_type_2_8dcf92ce62a90932e1c751768d0fd864.jpeg?width=800",
-      "date": "2026-12-05T14:23:54+09:00"
-    },
-    {
-      "title": "最初に言われた課題は、たいてい課題の全部ではない——FDEの「最初の数週間」の記録から",
-      "url": "https://note.com/storevance/n/n303417b9ea85",
-      "image": "https://assets.st-note.com/production/uploads/images/344891241/rectangle_large_type_2_6c798b782568d905dd5bec6be6f29014.jpeg?width=800",
-      "date": "2026-12-05T08:25:11+09:00"
     }
   ]
 }
