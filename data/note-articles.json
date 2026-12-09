@@ -2,6 +2,18 @@
   "account": "https://note.com/storevance",
   "articles": [
     {
+      "title": "社長の「手」を、役割ごとのAI秘書に分ける——私が毎日任せていること",
+      "url": "https://note.com/storevance/n/naa42b3576b11",
+      "image": "https://assets.st-note.com/production/uploads/images/346980619/rectangle_large_type_2_64e8052e850b1855cb12eb561c6aeb40.jpeg?width=800",
+      "date": "2026-12-09T13:43:24+09:00"
+    },
+    {
+      "title": "AIに何を触らせるかは、つなぐ前に一文で決める——FDEが顧客の現場に入る前に書く「影響範囲」の一枚",
+      "url": "https://note.com/storevance/n/nfcbec68661e4",
+      "image": "https://assets.st-note.com/production/uploads/images/346856443/rectangle_large_type_2_fdc45bc4c33cf68d74fdc8706f941b75.jpeg?width=800",
+      "date": "2026-12-09T08:32:41+09:00"
+    },
+    {
       "title": "「AIファーストにしたい」は、まだ課題ではない——AtlassianのFDPdM求人にある「コードを書く前」の仕事",
       "url": "https://note.com/storevance/n/nc09657deeda0",
       "image": "https://assets.st-note.com/production/uploads/images/346508968/rectangle_large_type_2_0533487851c70e03439581bd0110dfc6.jpeg?width=800",
@@ -24,18 +36,6 @@
       "url": "https://note.com/storevance/n/n8c8f127b9cf1",
       "image": "https://assets.st-note.com/production/uploads/images/345901475/rectangle_large_type_2_59f6c222dd9d84f2e2c9f8352b6c88ef.jpeg?width=800",
       "date": "2026-12-07T08:37:46+09:00"
-    },
-    {
-      "title": "今の手順を、そのままAIに任せない——保険のFDPdM求人にある「一つのルールにまとめる」仕事",
-      "url": "https://note.com/storevance/n/n3d6aa2faef2c",
-      "image": "https://assets.st-note.com/production/uploads/images/345527099/rectangle_large_type_2_0ca751796afa62474106c070296184e9.jpeg?width=800",
-      "date": "2026-12-06T14:21:16+09:00"
-    },
-    {
-      "title": "動いていることと、正しいことは違う——AIに渡す「指示書」を書くFDEの仕事",
-      "url": "https://note.com/storevance/n/n29c4bdbeda73",
-      "image": "https://assets.st-note.com/production/uploads/images/345377254/rectangle_large_type_2_e6077204dd1cab9ac7b094b4c5321ead.jpeg?width=800",
-      "date": "2026-12-06T08:22:11+09:00"
     }
   ]
 }
