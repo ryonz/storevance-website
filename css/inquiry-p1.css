@@ -1,0 +1,30 @@
+/* Inquiry improvements: shared headers and quieter in-page actions. */
+header.has-consultation{grid-template-columns:150px minmax(0,1fr) auto auto;gap:14px}
+header.has-consultation .head-cta{grid-column:auto;grid-row:auto;min-width:112px;min-height:38px;padding:0 16px;font-size:12px;line-height:1.4;box-sizing:border-box;text-align:center;background:#205c45}
+header.has-consultation nav{gap:clamp(10px,1.2vw,20px)}
+.mobile-language-label{font-size:11px;color:#737b76}
+.mobile-links .mobile-consultation{margin-top:12px;background:#205c45;color:white;border-radius:999px;text-align:center;padding:12px}
+.mobile-cta-bar{display:none}
+.inline-cta{width:min(1200px,90%);margin:0 auto 40px;text-align:center;padding:25px 0 35px}
+.process-section .inline-cta{width:100%;margin:36px 0 0;padding-bottom:0}
+.cta-microcopy{font-size:12px;line-height:1.8;color:#5d665f;margin:14px 0 0;display:flex;gap:4px 16px;justify-content:center;flex-wrap:wrap}
+.cta-microcopy span{display:inline-block}
+.content .cta-microcopy{justify-content:flex-start;color:inherit;max-width:580px;font-size:11px;gap:3px 12px}
+.home-contact .cta-microcopy{justify-content:flex-start}
+.contact-optional{grid-column:1/-1;padding:18px 20px;border-radius:12px;background:#f7f8f7}
+.contact-optional summary{font-size:14px;line-height:1.6;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.contact-optional summary:after{content:'＋';flex:none}
+.contact-optional[open] summary:after{content:'−'}
+.contact-optional summary:focus-visible{outline:2px solid #205c45;outline-offset:5px}
+.optional-fields{display:grid;gap:22px;margin-top:24px}
+.thanks-next{padding:28px;margin:36px 0;background:#f7f8f7;border-radius:18px;max-width:720px}
+.thanks-next h2{font-size:22px;margin:0 0 14px}.thanks-next p{font-size:15px;line-height:1.8}.thanks-next .consultation-button{margin-top:8px}
+@media(max-width:1100px){header.has-consultation{grid-template-columns:minmax(0,1fr) auto auto;gap:8px}header.has-consultation .head-cta{grid-column:2;grid-row:1}header.has-consultation .mobile-menu{grid-column:3;grid-row:1}header.has-consultation .mobile-links .language{display:flex;justify-content:center;padding-top:18px;gap:10px}header.has-consultation .language button{font-size:13px}}
+@media(max-width:650px){header.has-consultation{padding:5px 8px 5px 14px;gap:6px}header.has-consultation .brand{width:110px}header.has-consultation .brand img{width:117px}header.has-consultation .head-cta{min-width:0;min-height:34px;padding:7px 11px;font-size:11px;max-width:130px}html[lang=en] header.has-consultation .head-cta{max-width:104px;font-size:10px}.inline-cta{padding:10px 0 24px;margin-bottom:12px}.cta-microcopy{display:grid;gap:2px;font-size:11px;text-align:center}.content .cta-microcopy,.home-contact .cta-microcopy{text-align:left}.contact-optional{padding:16px}.contact-optional summary{font-size:13px}}
+@media(max-width:768px){body:has([data-mobile-cta-bar]){padding-bottom:calc(88px + env(safe-area-inset-bottom))}.mobile-cta-bar:not([hidden]){display:block;position:fixed;left:0;right:0;bottom:0;z-index:900;padding:10px 18px calc(10px + env(safe-area-inset-bottom));background:#fffffff5;box-shadow:0 -4px 24px #1728200c}.mobile-cta-bar a.consultation-button{display:flex;margin:0;width:100%;min-height:48px;padding:12px 18px;font-size:14px}.mobile-cta-bar[hidden],body:has(.cookie-preview:not([hidden])) .mobile-cta-bar{display:none}}
+
+/* Separate navigation from the action; keep the hero action clear on photography. */
+@media(min-width:1101px){header.has-consultation .head-cta{margin-left:24px}}
+.hero .content a.consultation-button{background:#fff;color:#17251f;border-color:#fff;box-shadow:0 6px 20px #10251f24}
+.hero .content a.consultation-button:hover{background:#f2f4f3;border-color:#f2f4f3;box-shadow:0 8px 24px #10251f38}
+.hero .content a.consultation-button:focus-visible{outline:3px solid #fff;outline-offset:5px}

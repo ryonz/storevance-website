@@ -2,10 +2,10 @@ const vm = require('node:vm');
 const fs = require('node:fs');
 const assert = require('node:assert/strict');
 const code = fs.readFileSync(require('node:path').join(__dirname, '../js/contact-refresh.js'), 'utf8');
-async function run({ok=true, success=true, valid=true, sdk='available', hostname='storevance.com'}={}) {
+async function run({ok=true, success=true, valid=true, sdk='available', hostname='storevance.com', company=''}={}) {
   const handlers={}, events=[], announcements=[], redirects=[];
   const field = value => ({value, validity:{typeMismatch:false}, setCustomValidity(){}, setAttribute(){}, removeAttribute(){}, addEventListener(){}, reportValidity(){}});
-  const form={elements:{topic:field(''),email:field('test@example.com'),name:field('Test'),company:field('Test company'),message:field('Test only'),botcheck:{checked:false}},
+  const form={elements:{topic:field(''),email:field('test@example.com'),name:field('Test'),company:field(company),message:field('Test only'),botcheck:{checked:false}},
     action:'https://example.invalid',addEventListener:(name,fn)=>handlers[name]=fn,reportValidity:()=>valid,setAttribute(){},removeAttribute(){},reset(){this.didReset=true;}};
   const status={dataset:{},focus(){},set className(v){announcements.push(v);}};
   const dom={'inquiry-form':form,'inquiry-submit':{},'form-status':status,'email-error':{dataset:{}},'form-language':{}};

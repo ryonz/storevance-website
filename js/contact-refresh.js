@@ -24,7 +24,7 @@
  form.addEventListener('submit',async event=>{
   event.preventDefault();if(busy||sent)return;const emailValid=validateEmail();if(!form.reportValidity()||!emailValid)return;
   if(form.elements.botcheck.checked)return;
-  const emptyField=['name','company','message'].map(key=>form.elements[key]).find(field=>!field.value.trim());
+  const emptyField=['name','message'].map(key=>form.elements[key]).find(field=>!field.value.trim());
   if(emptyField){emptyField.setCustomValidity(document.documentElement.lang==='en'?'Please enter a value.':'内容を入力してください。');emptyField.reportValidity();emptyField.addEventListener('input',()=>emptyField.setCustomValidity(''),{once:true});return;}
 
   busy=true;button.disabled=true;form.setAttribute('aria-busy','true');announce('sending');
