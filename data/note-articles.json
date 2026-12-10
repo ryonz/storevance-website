@@ -2,6 +2,12 @@
   "account": "https://note.com/storevance",
   "articles": [
     {
+      "title": "AI導入が試作で止まる会社が、先に決めること",
+      "url": "https://note.com/storevance/n/n6d089eea3501",
+      "image": "https://assets.st-note.com/production/uploads/images/347336191/rectangle_large_type_2_4591b30352e4911ee1a851bf37cff870.jpeg?width=800",
+      "date": "2026-12-10T08:31:45+09:00"
+    },
+    {
       "title": "社長の「手」を、役割ごとのAI秘書に分ける——私が毎日任せていること",
       "url": "https://note.com/storevance/n/naa42b3576b11",
       "image": "https://assets.st-note.com/production/uploads/images/346980619/rectangle_large_type_2_64e8052e850b1855cb12eb561c6aeb40.jpeg?width=800",
@@ -30,12 +36,6 @@
       "url": "https://note.com/storevance/n/na5123b51f36c",
       "image": "https://assets.st-note.com/production/uploads/images/346036306/rectangle_large_type_2_9e63c2067167e27503a1d73e84cf0d01.jpeg?width=800",
       "date": "2026-12-07T14:29:25+09:00"
-    },
-    {
-      "title": "「速くなる」が、解きたい課題とは限らない——AIの試作の前に「何を確かめるか」を書く",
-      "url": "https://note.com/storevance/n/n8c8f127b9cf1",
-      "image": "https://assets.st-note.com/production/uploads/images/345901475/rectangle_large_type_2_59f6c222dd9d84f2e2c9f8352b6c88ef.jpeg?width=800",
-      "date": "2026-12-07T08:37:46+09:00"
     }
   ]
 }
