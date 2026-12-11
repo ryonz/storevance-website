@@ -2,6 +2,12 @@
   "account": "https://note.com/storevance",
   "articles": [
     {
+      "title": "AI導入の試作が好評でも、安心できない理由",
+      "url": "https://note.com/storevance/n/n7da35851629a",
+      "image": "https://assets.st-note.com/production/uploads/images/347825371/rectangle_large_type_2_48e6273b4a5764daac601701c9d53183.jpeg?width=800",
+      "date": "2026-12-11T08:25:19+09:00"
+    },
+    {
       "title": "AI導入が試作で止まる会社が、先に決めること",
       "url": "https://note.com/storevance/n/n6d089eea3501",
       "image": "https://assets.st-note.com/production/uploads/images/347336191/rectangle_large_type_2_4591b30352e4911ee1a851bf37cff870.jpeg?width=800",
@@ -30,12 +36,6 @@
       "url": "https://note.com/storevance/n/n21c4482b1663",
       "image": "https://assets.st-note.com/production/uploads/images/346378393/rectangle_large_type_2_cb261b1e67a3cc941fa05cc0fd4f4b4f.jpeg?width=800",
       "date": "2026-12-08T08:25:01+09:00"
-    },
-    {
-      "title": "設計ツールを開く前に、「時間がどこで消えているか」を聞く——Gleanが業界別に出したFDPdM求人から",
-      "url": "https://note.com/storevance/n/na5123b51f36c",
-      "image": "https://assets.st-note.com/production/uploads/images/346036306/rectangle_large_type_2_9e63c2067167e27503a1d73e84cf0d01.jpeg?width=800",
-      "date": "2026-12-07T14:29:25+09:00"
     }
   ]
 }
