@@ -2,6 +2,12 @@
   "account": "https://note.com/storevance",
   "articles": [
     {
+      "title": "要望を全部かなえる開発が、あとで高くつく理由",
+      "url": "https://note.com/storevance/n/n7f566c277518",
+      "image": "https://assets.st-note.com/production/uploads/images/348311524/rectangle_large_type_2_fdc96dbbc746a703fa589271ed00c101.jpeg?width=800",
+      "date": "2026-12-12T08:24:40+09:00"
+    },
+    {
       "title": "AI導入の試作が好評でも、安心できない理由",
       "url": "https://note.com/storevance/n/n7da35851629a",
       "image": "https://assets.st-note.com/production/uploads/images/347825371/rectangle_large_type_2_48e6273b4a5764daac601701c9d53183.jpeg?width=800",
@@ -30,12 +36,6 @@
       "url": "https://note.com/storevance/n/nc09657deeda0",
       "image": "https://assets.st-note.com/production/uploads/images/346508968/rectangle_large_type_2_0533487851c70e03439581bd0110dfc6.jpeg?width=800",
       "date": "2026-12-08T14:28:55+09:00"
-    },
-    {
-      "title": "一文で言えないものは、まだつくらない——AnthropicのFDEチームが公開した「アイデアから本番まで」の手順",
-      "url": "https://note.com/storevance/n/n21c4482b1663",
-      "image": "https://assets.st-note.com/production/uploads/images/346378393/rectangle_large_type_2_cb261b1e67a3cc941fa05cc0fd4f4b4f.jpeg?width=800",
-      "date": "2026-12-08T08:25:01+09:00"
     }
   ]
 }
