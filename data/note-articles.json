@@ -2,6 +2,12 @@
   "account": "https://note.com/storevance",
   "articles": [
     {
+      "title": "「誰が決めるか」が曖昧なまま、AI開発を始めない",
+      "url": "https://note.com/storevance/n/n521cc76d8c0f",
+      "image": "https://assets.st-note.com/production/uploads/images/348814658/rectangle_large_type_2_055fb1270287db181f506057434cab60.jpeg?width=800",
+      "date": "2026-12-13T08:29:26+09:00"
+    },
+    {
       "title": "要望を全部かなえる開発が、あとで高くつく理由",
       "url": "https://note.com/storevance/n/n7f566c277518",
       "image": "https://assets.st-note.com/production/uploads/images/348311524/rectangle_large_type_2_fdc96dbbc746a703fa589271ed00c101.jpeg?width=800",
@@ -30,12 +36,6 @@
       "url": "https://note.com/storevance/n/nfcbec68661e4",
       "image": "https://assets.st-note.com/production/uploads/images/346856443/rectangle_large_type_2_fdc45bc4c33cf68d74fdc8706f941b75.jpeg?width=800",
       "date": "2026-12-09T08:32:41+09:00"
-    },
-    {
-      "title": "「AIファーストにしたい」は、まだ課題ではない——AtlassianのFDPdM求人にある「コードを書く前」の仕事",
-      "url": "https://note.com/storevance/n/nc09657deeda0",
-      "image": "https://assets.st-note.com/production/uploads/images/346508968/rectangle_large_type_2_0533487851c70e03439581bd0110dfc6.jpeg?width=800",
-      "date": "2026-12-08T14:28:55+09:00"
     }
   ]
 }
