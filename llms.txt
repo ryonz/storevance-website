@@ -6,6 +6,7 @@
 - [中小企業向けAI推進室](https://storevance.com/ai-office): 外部AI担当として助言・体制構築・実装と定着まで
 - [FDPdM × FDE](https://storevance.com/fdpdm): 現場の課題整理・要件定義からシステム開発・導入・改善まで一体で支援
 - [新規事業](https://storevance.com/new-business): 構想からMVPと検証まで
+- [AI駆動システム開発](https://storevance.com/ai-driven-development): 設計・実装・テストにAIを活用する業務システム開発。30万円から。
 - [AI開発](https://storevance.com/ai-development): 1業務からAI導入を検証
 - [料金](https://storevance.com/pricing): 個別見積もりの考え方
 

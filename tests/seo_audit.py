@@ -38,3 +38,29 @@ for name in ('404.html','pages/thanks.html'):
  assert 'noindex' in (ROOT/name).read_text()
 assert '<html' not in (ROOT/'robots.txt').read_text()
 print(f'PASS: {len(urls)} canonical pages, metadata, JSON-LD, local assets/links, static note cards, noindex')
+
+# Check the links in the body independently of the shared navigation.
+from urllib.parse import parse_qs
+topics = {
+ '/ai-office': 'AI Office',
+ '/ai-driven-development': 'System development',
+ '/fdpdm': 'FDPdM',
+}
+for filename in ('index.html','services.html','pricing.html'):
+ source=(ROOT/filename).read_text().split('<main',1)[1].split('</main>',1)[0]
+ links={d.get('href') for tag,d in Page(source).tags if tag=='a'}
+ assert topics.keys() <= links, (filename,topics.keys()-links)
+options={d.get('value') for tag,d in Page((ROOT/'contact.html').read_text()).tags if tag=='option'}
+for path,topic in topics.items():
+ url='https://storevance.com'+path
+ assert url in urls and topic in options, path
+ page=Page((ROOT/(path[1:]+'.html')).read_text())
+ graph={node['@type']:node for node in page.schemas[0]['@graph']}
+ service=graph['Service']
+ assert graph['WebPage']['mainEntity']['@id']==service['@id'], path
+ assert service['url']==url==graph['WebPage']['url'], path
+ crumb=graph['BreadcrumbList']['itemListElement'][-1]
+ assert crumb['item']==url and crumb['name']==service['name'], path
+ contacts=[urlsplit(d['href']) for tag,d in page.tags if tag=='a' and d.get('href','').startswith('/contact')]
+ assert contacts and all(parse_qs(u.query).get('topic')==[topic] for u in contacts), path
+print('PASS: service entry points, schema references, breadcrumb names and consultation topics')
