@@ -2,6 +2,12 @@
   "account": "https://note.com/storevance",
   "articles": [
     {
+      "title": "AIで速くなったのに、成果が増えないのはなぜか",
+      "url": "https://note.com/storevance/n/nea7c185377a7",
+      "image": "https://assets.st-note.com/production/uploads/images/349878400/rectangle_large_type_2_e69cbc32482ea19fc390f6cfbb295c67.jpeg?width=800",
+      "date": "2026-12-15T08:29:31+09:00"
+    },
+    {
       "title": "納品のあと、社内で回せるか",
       "url": "https://note.com/storevance/n/nf0a1847e29a2",
       "image": "https://assets.st-note.com/production/uploads/images/349355555/rectangle_large_type_2_7ded23b32489f43f92fb3e073ea956d5.jpeg?width=800",
@@ -30,12 +36,6 @@
       "url": "https://note.com/storevance/n/n6d089eea3501",
       "image": "https://assets.st-note.com/production/uploads/images/347336191/rectangle_large_type_2_4591b30352e4911ee1a851bf37cff870.jpeg?width=800",
       "date": "2026-12-10T08:31:45+09:00"
-    },
-    {
-      "title": "社長の「手」を、役割ごとのAI秘書に分ける——私が毎日任せていること",
-      "url": "https://note.com/storevance/n/naa42b3576b11",
-      "image": "https://assets.st-note.com/production/uploads/images/346980619/rectangle_large_type_2_64e8052e850b1855cb12eb561c6aeb40.jpeg?width=800",
-      "date": "2026-12-09T13:43:24+09:00"
     }
   ]
 }
