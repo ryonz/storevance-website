@@ -2,6 +2,12 @@
   "account": "https://note.com/storevance",
   "articles": [
     {
+      "title": "AI活用の案は出るのに、最初にやる1件が決まらない理由",
+      "url": "https://note.com/storevance/n/n376854a92683",
+      "image": "https://assets.st-note.com/production/uploads/images/351925328/rectangle_large_type_2_35cd56bb6de95225f8ecd995df8642c1.jpeg?width=800",
+      "date": "2026-12-19T08:33:41+09:00"
+    },
+    {
       "title": "「伴走します」で頼んだAI開発が、普通の受託と変わらない理由",
       "url": "https://note.com/storevance/n/n6f59f3bc9cfe",
       "image": "https://assets.st-note.com/production/uploads/images/351399483/rectangle_large_type_2_618bd57cf7e5ff9e41e763679d6f4f4b.jpeg?width=800",
@@ -30,12 +36,6 @@
       "url": "https://note.com/storevance/n/n7f566c277518",
       "image": "https://assets.st-note.com/production/uploads/images/348311524/rectangle_large_type_2_fdc96dbbc746a703fa589271ed00c101.jpeg?width=800",
       "date": "2026-12-12T08:24:40+09:00"
-    },
-    {
-      "title": "AI導入の試作が好評でも、安心できない理由",
-      "url": "https://note.com/storevance/n/n7da35851629a",
-      "image": "https://assets.st-note.com/production/uploads/images/347825371/rectangle_large_type_2_48e6273b4a5764daac601701c9d53183.jpeg?width=800",
-      "date": "2026-12-11T08:25:19+09:00"
     }
   ]
 }
