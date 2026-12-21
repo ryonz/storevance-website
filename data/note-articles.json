@@ -2,6 +2,12 @@
   "account": "https://note.com/storevance",
   "articles": [
     {
+      "title": "現場と開発が離れたままでは、AI投資は成果にならない",
+      "url": "https://note.com/storevance/n/nb92bb5e12b82",
+      "image": "https://assets.st-note.com/production/uploads/images/353032819/rectangle_large_type_2_024212ae0b8eee1c3bd5196cb12492f0.jpeg?width=800",
+      "date": "2026-12-21T08:35:25+09:00"
+    },
+    {
       "title": "チャットAIは使われているのに、会社の業務が変わらない理由",
       "url": "https://note.com/storevance/n/n647165dc6d02",
       "image": "https://assets.st-note.com/production/uploads/images/352454121/rectangle_large_type_2_e2c4491deee312319b19c8a3ca19b2f4.jpeg?width=800",
@@ -30,12 +36,6 @@
       "url": "https://note.com/storevance/n/nf0a1847e29a2",
       "image": "https://assets.st-note.com/production/uploads/images/349355555/rectangle_large_type_2_7ded23b32489f43f92fb3e073ea956d5.jpeg?width=800",
       "date": "2026-12-14T08:34:43+09:00"
-    },
-    {
-      "title": "「誰が決めるか」が曖昧なまま、AI開発を始めない",
-      "url": "https://note.com/storevance/n/n521cc76d8c0f",
-      "image": "https://assets.st-note.com/production/uploads/images/348814658/rectangle_large_type_2_055fb1270287db181f506057434cab60.jpeg?width=800",
-      "date": "2026-12-13T08:29:26+09:00"
     }
   ]
 }
