@@ -2,6 +2,12 @@
   "account": "https://note.com/storevance",
   "articles": [
     {
+      "title": "AI開発を急いでも、データと権限の調整で何カ月も止まる理由",
+      "url": "https://note.com/storevance/n/n5aa8d40d2e89",
+      "image": "https://assets.st-note.com/production/uploads/images/353580468/rectangle_large_type_2_10ca475f94d42dad3f1b9c5224a9dc7d.jpeg?width=800",
+      "date": "2026-12-22T08:36:41+09:00"
+    },
+    {
       "title": "現場と開発が離れたままでは、AI投資は成果にならない",
       "url": "https://note.com/storevance/n/nb92bb5e12b82",
       "image": "https://assets.st-note.com/production/uploads/images/353032819/rectangle_large_type_2_024212ae0b8eee1c3bd5196cb12492f0.jpeg?width=800",
@@ -30,12 +36,6 @@
       "url": "https://note.com/storevance/n/nea7c185377a7",
       "image": "https://assets.st-note.com/production/uploads/images/349878400/rectangle_large_type_2_e69cbc32482ea19fc390f6cfbb295c67.jpeg?width=800",
       "date": "2026-12-15T08:29:31+09:00"
-    },
-    {
-      "title": "納品のあと、社内で回せるか",
-      "url": "https://note.com/storevance/n/nf0a1847e29a2",
-      "image": "https://assets.st-note.com/production/uploads/images/349355555/rectangle_large_type_2_7ded23b32489f43f92fb3e073ea956d5.jpeg?width=800",
-      "date": "2026-12-14T08:34:43+09:00"
     }
   ]
 }
