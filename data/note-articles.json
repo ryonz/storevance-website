@@ -2,6 +2,12 @@
   "account": "https://note.com/storevance",
   "articles": [
     {
+      "title": "AI人材を採用するか外に頼むかは、「何カ月分の仕事があるか」で決める",
+      "url": "https://note.com/storevance/n/nf1d230e16c57",
+      "image": "https://assets.st-note.com/production/uploads/images/354111828/rectangle_large_type_2_9396fce867c2bb4cf17540a3c5141cd4.jpeg?width=800",
+      "date": "2026-12-23T08:33:14+09:00"
+    },
+    {
       "title": "AI開発を急いでも、データと権限の調整で何カ月も止まる理由",
       "url": "https://note.com/storevance/n/n5aa8d40d2e89",
       "image": "https://assets.st-note.com/production/uploads/images/353580468/rectangle_large_type_2_10ca475f94d42dad3f1b9c5224a9dc7d.jpeg?width=800",
@@ -30,12 +36,6 @@
       "url": "https://note.com/storevance/n/n6f59f3bc9cfe",
       "image": "https://assets.st-note.com/production/uploads/images/351399483/rectangle_large_type_2_618bd57cf7e5ff9e41e763679d6f4f4b.jpeg?width=800",
       "date": "2026-12-18T08:34:30+09:00"
-    },
-    {
-      "title": "AIで速くなったのに、成果が増えないのはなぜか",
-      "url": "https://note.com/storevance/n/nea7c185377a7",
-      "image": "https://assets.st-note.com/production/uploads/images/349878400/rectangle_large_type_2_e69cbc32482ea19fc390f6cfbb295c67.jpeg?width=800",
-      "date": "2026-12-15T08:29:31+09:00"
     }
   ]
 }
