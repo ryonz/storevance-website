@@ -1,0 +1,58 @@
+.glass-landing .search-lp .ad-block{
+  width:min(1100px,91%);margin:clamp(72px,8vw,124px) auto 0;padding:0;
+  scroll-margin-top:100px;color:var(--lp-ink)
+}
+.ad-label{font:700 12px/1.6 Arial;letter-spacing:.15em;color:#526678;margin-bottom:14px}
+.ad-block h2{font-size:clamp(26px,2.7vw,38px);line-height:1.45;text-wrap:balance}
+.ad-block h3{font-size:clamp(18px,1.55vw,21px);margin:0 0 10px;letter-spacing:-.025em}
+.ad-block p{color:#414f5d;text-wrap:pretty;line-height:1.85}
+.ad-demo,.ad-faq{display:grid;grid-template-columns:40% 54%;gap:6%;align-items:center}
+.ad-demo p+p{margin-top:14px}
+.ad-ref{color:#243e56;display:inline-block;font-size:14px;margin-top:22px;text-decoration:underline;text-underline-offset:5px}
+.ad-demo figure{margin:0;background:linear-gradient(135deg,#f2f6fa,#e2ebf3);padding:clamp(20px,3vw,42px);border-radius:14px}
+.ad-demo figcaption{font-size:13px;color:#47596a;margin-bottom:26px}
+.ad-ask{background:#253b50;color:white;border-radius:18px 18px 3px 18px;padding:14px 18px;max-width:90%;width:fit-content;margin:0 0 20px auto;line-height:1.6}
+.ad-sample{display:grid;grid-template-columns:1fr 26%;align-items:center;gap:16px;background:white;border-radius:12px;padding:20px;margin-top:24px;box-shadow:0 8px 22px #2039520c}
+.ad-sample img{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:7px}
+.ad-sample small{font-size:12px;color:#546578}
+.ad-sample h3{font-size:17px;margin:8px 0 4px}
+.ad-sample p{font-size:14px;line-height:1.6}
+.ad-grid,.ad-costs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:reason}
+.ad-grid article,.ad-costs article,.ad-faq details{background:#f4f6f8;padding:clamp(22px,2vw,32px);border-radius:10px}
+.ad-grid article:before{display:block;counter-increment:reason;content:counter(reason,decimal-leading-zero);font:400 30px/1.2 Arial;color:#496783;margin-bottom:24px}
+.ad-flow{padding:0;margin:0;list-style:none;counter-reset:step;display:grid;gap:24px}
+.ad-flow li{display:grid;grid-template-columns:52px 1fr 28%;gap:3%;align-items:center}
+.ad-flow li:before{counter-increment:step;content:counter(step,decimal-leading-zero);display:grid;place-items:center;background:#243b51;color:white;border-radius:50%;width:52px;height:52px;font:600 16px Arial}
+.ad-flow strong{font-size:15px;line-height:1.7;background:#edf3f8;padding:18px;text-align:center;border-radius:8px;color:#243b51}
+.ad-proof{background:#eaf1f7;padding:clamp(24px,3vw,42px);margin-top:40px;border-radius:10px}
+.ad-costs{grid-template-columns:1fr 1fr;margin-top:24px}
+.ad-faq{align-items:start}
+.ad-faq details{padding:0 20px;margin-bottom:10px}
+.ad-faq summary{display:flex;align-items:center;justify-content:space-between;gap:14px;cursor:pointer;list-style:none;font-weight:600;padding:20px 0;line-height:1.65}
+.ad-faq summary::-webkit-details-marker{display:none}
+.ad-faq summary:after{content:"+";font:400 22px Arial}
+.ad-faq details[open] summary:after{content:"−"}
+.ad-faq details p{padding-bottom:22px}
+.glass-landing .search-lp .ad-end{padding:clamp(40px,5vw,74px) 6%;background:#151515;border-radius:10px;text-align:center}
+.ad-end h2{color:white;margin-bottom:14px}
+.ad-end p{color:#eee}
+body .ad-end a.consultation-button{display:inline-flex;margin:28px auto 0;background:white;color:#111;padding:16px 36px;min-height:56px;font-size:17px}
+body .ad-end a.consultation-button:is(:hover,:focus-visible){color:#111;background:#eee}
+@media(max-width:900px){
+ .ad-demo,.ad-faq,.ad-grid{grid-template-columns:1fr;gap:20px}
+ .ad-grid article:before{float:left;font-size:20px;margin:0 14px 10px 0}
+ .ad-grid p{clear:both}
+ .ad-faq h2{margin:0}
+}
+@media(max-width:680px){
+ .ad-block p,.ad-ask{font-size:15px}
+ .ad-costs{grid-template-columns:1fr;gap:12px}
+ .ad-flow li{grid-template-columns:36px 1fr;gap:10px 14px;align-items:start}
+ .ad-flow li:before{width:36px;height:36px;font-size:14px}
+ .ad-flow strong{grid-column:2;padding:10px 14px;text-align:left;font-size:14px}
+ .ad-sample{position:relative;display:block;padding:16px}
+ .ad-sample img{position:absolute;width:42px;right:12px;top:12px}
+ .ad-sample small{display:block;padding-right:42px;min-height:34px}
+ .ad-sample p{font-size:14px}
+ .ad-faq summary{font-size:15px}
+}
