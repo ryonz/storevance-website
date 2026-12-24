@@ -2,12 +2,14 @@
 /meo-personal/* https://meo-personal.com/:splat 301
 
 # Current website routes
+/services /#services 301
+/services.html /#services 301
 /pages/contact /contact 301
 /pages/contact.html /contact 301
 /pages/about /company 301
 /pages/about.html /company 301
-/pages/services /services 301
-/pages/services.html /services 301
+/pages/services /#services 301
+/pages/services.html /#services 301
 /pages/news /news 301
 /pages/news.html /news 301
 
@@ -15,15 +17,15 @@
 /fdpdm.html /ai-driven-development 301
 /system-development /ai-driven-development 301
 /system-development.html /ai-driven-development 301
-/aio-llmo /services 301
-/aio-llmo.html /services 301
+/aio-llmo /#services 301
+/aio-llmo.html /#services 301
 /columns/fdpdm /ai-driven-development 301
 /columns/fdpdm.html /ai-driven-development 301
-/solutions/excel /services#excel 301
-/solutions/excel.html /services#excel 301
-/new-business /services#venture 301
-/new-business.html /services#venture 301
-/cases /services 301
-/cases.html /services 301
-/products /services 301
-/products.html /services 301
+/solutions/excel /#excel 301
+/solutions/excel.html /#excel 301
+/new-business /#venture 301
+/new-business.html /#venture 301
+/cases /#services 301
+/cases.html /#services 301
+/products /#services 301
+/products.html /#services 301

@@ -46,7 +46,7 @@ topics = {
  '/ai-office': 'AI Office',
  '/chatbot': 'Chatbot',
 }
-for filename in ('index.html','services.html','pricing.html'):
+for filename in ('index.html','pricing.html'):
  source=(ROOT/filename).read_text().split('<main',1)[1].split('</main>',1)[0]
  links={d.get('href') for tag,d in Page(source).tags if tag=='a'}
  assert topics.keys() <= links, (filename,topics.keys()-links)
@@ -65,18 +65,18 @@ for path,topic in topics.items():
  assert contacts and all(parse_qs(u.query).get('topic')==[topic] for u in contacts), path
 print('PASS: service entry points, schema references, breadcrumb names and consultation topics')
 assert 'System development' in options and 'Products' not in options
-service_ids={d.get('id') for _,d in Page((ROOT/'services.html').read_text()).tags}
-assert {'development','excel','venture'} <= service_ids
+service_ids={d.get('id') for _,d in Page((ROOT/'index.html').read_text()).tags}
+assert {'services','excel','venture'} <= service_ids
 home=(ROOT/'index.html').read_text()
 examples=home.split('class="home-section sv-examples">')[1].split('</section>')[0]
 assert examples.count('href="/contact?topic=System%20development"')==3
 assert '詳しく見る' not in examples and 'products-section' not in home
 assert 'data-mobile-cta-bar hidden' not in home and 'aria-labelledby="rates-heading"' in home
-retired={'/fdpdm':'development','/system-development':'development','/columns/fdpdm':'development',
+retired={'/services':'services','/fdpdm':'development','/system-development':'development','/columns/fdpdm':'development',
          '/solutions/excel':'excel','/new-business':'venture',
          '/products':'','/cases':'','/aio-llmo':''}
 for path,fragment in retired.items():
- target='/ai-driven-development' if fragment=='development' else '/services'+('#'+fragment if fragment else '')
+ target='/ai-driven-development' if fragment=='development' else '/#'+(fragment or 'services')
  assert f'{path} {target} 301' in (ROOT/'_redirects').read_text().splitlines()
  assert 'https://storevance.com'+path not in urls
 for url in urls:
