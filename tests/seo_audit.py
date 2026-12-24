@@ -42,9 +42,9 @@ print(f'PASS: {len(urls)} canonical pages, metadata, JSON-LD, local assets/links
 # Check the links in the body independently of the shared navigation.
 from urllib.parse import parse_qs
 topics = {
- '/ai-office': 'AI Office',
  '/ai-driven-development': 'System development',
- '/fdpdm': 'FDPdM',
+ '/ai-office': 'AI Office',
+ '/chatbot': 'Chatbot',
 }
 for filename in ('index.html','services.html','pricing.html'):
  source=(ROOT/filename).read_text().split('<main',1)[1].split('</main>',1)[0]
@@ -64,3 +64,24 @@ for path,topic in topics.items():
  contacts=[urlsplit(d['href']) for tag,d in page.tags if tag=='a' and d.get('href','').startswith('/contact')]
  assert contacts and all(parse_qs(u.query).get('topic')==[topic] for u in contacts), path
 print('PASS: service entry points, schema references, breadcrumb names and consultation topics')
+assert 'System development' in options and 'Products' not in options
+service_ids={d.get('id') for _,d in Page((ROOT/'services.html').read_text()).tags}
+assert {'development','excel','venture'} <= service_ids
+home=(ROOT/'index.html').read_text()
+examples=home.split('class="home-section sv-examples">')[1].split('</section>')[0]
+assert examples.count('href="/contact?topic=System%20development"')==3
+assert '詳しく見る' not in examples and 'products-section' not in home
+assert 'data-mobile-cta-bar hidden' not in home and 'aria-labelledby="rates-heading"' in home
+retired={'/fdpdm':'development','/system-development':'development','/columns/fdpdm':'development',
+         '/solutions/excel':'excel','/new-business':'venture',
+         '/products':'','/cases':'','/aio-llmo':''}
+for path,fragment in retired.items():
+ target='/ai-driven-development' if fragment=='development' else '/services'+('#'+fragment if fragment else '')
+ assert f'{path} {target} 301' in (ROOT/'_redirects').read_text().splitlines()
+ assert 'https://storevance.com'+path not in urls
+for url in urls:
+ name=urlsplit(url).path.strip('/') or 'index'
+ page=Page((ROOT/(name+'.html')).read_text())
+ links={urlsplit(d['href']).path for tag,d in page.tags if tag=='a' and 'href' in d}
+ assert '/chatbot' in links and not links.intersection(retired),name
+print('PASS: consolidated navigation and legacy redirects')

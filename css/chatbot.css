@@ -1,0 +1,89 @@
+.cb{width:min(90%,1180px);margin:auto;padding:clamp(105px,9vw,148px) 0;color:#111}
+.cb section{margin-bottom:clamp(80px,9vw,134px)}
+.cb :is(h1,h2,h3,p){margin:0}
+.cb h1{font-size:clamp(32px,4vw,53px);line-height:1.32;letter-spacing:-.065em;margin:20px 0 26px}
+.cb h1 span{display:block}
+.cb h2{font-size:clamp(25px,2.7vw,36px);letter-spacing:-.04em;line-height:1.42;margin-bottom:30px;text-wrap:balance}
+.cb h3{font-size:20px;margin-bottom:10px}
+.cb p{line-height:1.9;color:#434343;font-size:16px}
+.cb-label{font:700 12px/1.6 Arial;letter-spacing:.14em;color:#555}
+.cb-hero,.cb-custom{display:grid;grid-template-columns:43% 53%;gap:4%;align-items:center}
+.cb-hero>div:first-child p{max-width:28em}
+.cb p.cb-price{font-size:14px;margin:16px 0 24px}
+.cb a.consultation-button{margin:0;min-height:56px;padding:16px 38px;font-size:17px}
+.cb-stage{position:relative;height:520px;background:linear-gradient(145deg,#edf0ed,#e3e5e2);border-radius:14px;overflow:hidden;isolation:isolate}
+.cb-site,.cb-chat{position:absolute;background:white;border-radius:14px;overflow:hidden;box-shadow:0 16px 40px #1b251c21}
+.cb-site{inset:9% 8% 11% 6%}
+.cb-chrome{font:10px/30px Arial;padding-left:14px;background:#fafafa;color:#bbb}
+.cb-menu{display:flex;align-items:center;justify-content:space-between;padding:0 6%;height:14%;font-size:11px}
+.cb-menu b{font:bold 25px Arial;letter-spacing:-2px}
+.cb-photo{background:linear-gradient(90deg,#1118,transparent),url('/assets/system-products/meeting-room.jpg') center/cover;height:63%;padding:7% 6%;color:white;font:bold clamp(24px,3vw,42px)/1 Arial;letter-spacing:-.05em}
+.cb-bottom{font:700 10px Arial;letter-spacing:.1em;padding:5% 6%}
+.cb-chat{right:4%;bottom:6%;width: min(59%,305px);overflow:visible;box-shadow:0 10px 40px #161c2036}
+.cb-head{background:#161616;color:white;padding:17px 12px 17px 77px;border-radius:14px 14px 0 0;font-size:14px;position:relative}
+.cb-bot{width:78px}
+.cb-head img{position:absolute;bottom:6px;left:1px}
+.cb-messages{padding:16px 14px 0;min-height:215px}
+.cb-messages p{background:#f1f2f2;font-size:13px;color:#111;line-height:1.55;margin-bottom:10px;padding:9px 11px;border-radius:12px 12px 12px 2px;max-width:92%;width:fit-content}
+.cb-messages div p:first-child{margin-left:auto;background:#222;color:white;border-radius:12px 12px 2px 12px}
+.cb-picks{display:flex;gap:8px;padding:0 14px 16px}
+.cb-picks button{cursor:pointer;flex:1;font:600 13px Arial;min-height:44px;background:white;color:#141414;border:1px solid #aaa;border-radius:24px}
+.cb-picks button[aria-pressed=true]{background:#dbfa89;border-color:#dbfa89}
+.cb-picks button:hover{border-color:#111}
+.cb-label+h2{margin-top:14px}
+.cb .detail-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.cb .detail-grid article{background:#f6f6f6;border-radius:10px;padding:28px}
+.cb svg{width:36px;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;fill:none;margin-bottom:25px}
+.cb-custom img{display:block;width:100%;aspect-ratio:1.85;object-fit:cover;border-radius:10px}
+.cb-custom{grid-template-columns:45% 47%;gap:8%}
+.cb-item+.cb-item{margin-top:28px}
+.cb-team{max-width:780px;margin:auto}
+.cb .cb-end{text-align:center;background:#151515;color:white;border-radius:10px;padding:48px 6%;margin-bottom:0}
+.cb-end h2{margin:14px 0}
+.cb-end p{color:#eee;max-width:660px;margin:0 auto 26px}
+.cb-end a.consultation-button{background:white;color:#111}
+.cb-end a.consultation-button:hover{background:#eee}
+@media(max-width:1000px){
+ .cb-chat{width:65%}
+ .cb .detail-grid article{padding:18px}
+ .cb-photo{font-size:22px}
+}
+@media(max-width:850px){
+ .cb-hero,.cb-custom,.cb .detail-grid{grid-template-columns:1fr;gap:24px}
+ .cb-hero>div:first-child p{max-width:none}
+ .cb h1{font-size:clamp(30px,8.6vw,46px)}
+ .cb-stage{height:490px}
+ .cb-site{inset:5% 5% 12%}
+ .cb-chat{width:min(80%,300px);bottom:4%}
+ .cb-menu{height:11%}
+ .cb-photo{padding:14px 5%;height:72%}
+ .cb .detail-grid{gap:12px}
+ .cb svg{float:left;width:28px;margin:0 12px 10px 0}
+ .cb article p{clear:both}
+}
+@media(max-width:500px){
+ .cb-stage{height:515px}
+ .cb-chat{width:86%}
+ .cb a.consultation-button{width:100%}
+ .cb-photo{font-size:20px}
+ .cb-head{font-size:13px}
+}
+@media(prefers-reduced-motion:no-preference){
+ .cb-head img{animation:hello 3.8s ease-in-out infinite}
+ @keyframes hello{50%{transform:translateY(-4px) rotate(5deg)}}
+ .cb-messages div:not([hidden]) p:last-child{animation:reply .3s ease-out}
+ @keyframes reply{from{opacity:0;transform:translateY(5px)}}
+ @supports(animation-timeline:view()){
+ .cb section:not(.cb-hero){animation:reply linear both;animation-timeline:view();animation-range:entry 0% entry 18%}
+ }
+}
+.cb-chrome span{color:#525252;font-size:11px}
+.cb-hero p{text-wrap:pretty}
+@media(min-width:851px) and (max-width:1100px){
+ .cb-photo{padding:12px 5%;font-size:20px}
+}
+@media(max-width:850px){
+ .cb{padding-top:38px}
+ .cb h1{margin:12px 0 16px}
+ .cb p.cb-price{margin:10px 0 18px;font-size:13px}
+}

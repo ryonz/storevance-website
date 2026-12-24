@@ -37,3 +37,9 @@
 @media(max-width:700px){.scroll-reveal{transition-duration:.45s}.scroll-reveal.reveal-pending{transform:translateY(10px)}}
 @media(prefers-reduced-motion:reduce){.scroll-reveal,.scroll-reveal.reveal-pending{opacity:1;transform:none;transition:none}}
 @media print{.scroll-reveal,.scroll-reveal.reveal-pending{opacity:1;transform:none;transition:none}}
+
+@media (min-width:851px) and (prefers-reduced-motion:no-preference){
+  .home-sections :is(.sv-grid,.columns-grid) > .scroll-reveal:nth-child(3n+2){transition-delay:75ms}
+  .home-sections :is(.sv-grid,.columns-grid) > .scroll-reveal:nth-child(3n+3){transition-delay:150ms}
+}
+.scroll-reveal:focus-within{transition:none}
