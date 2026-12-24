@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" fill="none">
+  <defs>
+    <g id="cube" stroke="#f6f6f6" stroke-width="1.6" stroke-linejoin="round">
+      <path fill="#e3e3e3" d="M0 24 42 0 84 24 42 48Z"/>
+      <path fill="#ededed" d="M0 24 42 48V96L0 72Z"/>
+      <path fill="#d3d3d3" d="M42 48 84 24V72L42 96Z"/>
+    </g>
+  </defs>
+  <use href="#cube" x="-42" y="80"/>
+  <use href="#cube" x="0" y="152"/>
+  <use href="#cube" x="42" y="176"/>
+  <use href="#cube" x="84" y="200"/>
+  <use href="#cube" x="126" y="224"/>
+  <use href="#cube" x="168" y="248" opacity=".55"/>
+  <use href="#cube" x="0" y="104"/>
+  <use href="#cube" x="42" y="128"/>
+  <use href="#cube" x="-42" y="128"/>
+  <use href="#cube" x="0" y="200"/>
+  <use href="#cube" x="42" y="224"/>
+  <use href="#cube" x="84" y="248"/>
+  <use href="#cube" x="-42" y="224"/>
+  <use href="#cube" x="0" y="248"/>
+  <use href="#cube" x="42" y="272"/>
+  <use href="#cube" transform="translate(153 154) scale(.48)" opacity=".75"/>
+  <use href="#cube" transform="translate(71 58) scale(.34)"/>
+  <use href="#cube" transform="translate(237 219) scale(.25)"/>
+</svg>
