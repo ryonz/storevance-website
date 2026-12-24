@@ -1,1 +1,15 @@
-.representative-profile{border-top:1px solid #dce5df;margin-top:55px;padding-top:45px}.representative-profile h2{font-size:28px;margin:0 0 32px}.profile-layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:45px;max-width:1000px}.profile-role{font-size:14px;color:#68786d;margin:0 0 10px}.profile-name{font-size:34px;font-weight:600;letter-spacing:.06em;margin:0}.profile-roman{font-size:14px;color:#68786d;margin:10px 0}.profile-layout>div:last-child p{font-size:16px;line-height:2;margin:0 0 22px;color:#46534b}@media(max-width:700px){.profile-layout{grid-template-columns:1fr;gap:20px}.representative-profile h2{font-size:24px}.profile-name{font-size:28px}.profile-layout>div:last-child p{font-size:15px}}
+.company-founder{display:grid;grid-template-columns:minmax(0,1fr) 32%;gap:clamp(30px,5vw,76px);align-items:center;margin:clamp(56px,7vw,92px) 0}
+.company-founder .editorial-kicker{font-size:14px;font-weight:700;margin:0 0 12px}
+.company-founder h2{font-size:clamp(26px,2.6vw,36px);line-height:1.45;letter-spacing:-.04em;margin:0 0 20px}
+.company-founder p{font-size:15px;line-height:1.95;margin:0 0 16px;color:#333}
+.company-founder h3{margin:28px 0 12px;font-size:18px}
+.company-founder .sv-profile p{font-size:14px;margin:0}
+.company-founder figure{margin:0;width:100%;max-width:346px;justify-self:center}
+.company-founder img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center top}
+.company-founder .founder-signature{justify-content:center;gap:14px;margin-top:14px;flex-wrap:wrap}
+html[lang=en] .company-founder .signature-name{font:600 21px/1.3 Arial,sans-serif}
+@media(max-width:700px){
+ .company-founder{grid-template-columns:1fr}
+ .company-founder figure{width:min(74%,290px)}
+ .company-founder img{aspect-ratio:4/3}
+}
