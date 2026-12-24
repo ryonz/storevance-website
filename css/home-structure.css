@@ -1,6 +1,6 @@
 /* Homepage and related services */
 .hero-heading span{display:block}
-.home-contact .cta-microcopy{font-size:14px;margin-top:12px}
+.home-contact .cta-microcopy{display:block;text-align:center;font-size:14px;margin:12px auto 0}
 .home .home-section:not(.editorial-concept){padding-block:clamp(44px,5.2vw,80px)}
 .home .section-heading{margin-bottom:24px}
 .sv-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,32px);margin-top:32px}
