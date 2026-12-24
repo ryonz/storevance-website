@@ -2,40 +2,40 @@
   "account": "https://note.com/storevance",
   "articles": [
     {
-      "title": "「誰が決めるか」が曖昧なまま、AI開発を始めない",
-      "url": "https://note.com/storevance/n/n521cc76d8c0f",
-      "image": "https://assets.st-note.com/production/uploads/images/348814658/rectangle_large_type_2_055fb1270287db181f506057434cab60.jpeg?width=800",
-      "date": "2026-12-13T08:29:26+09:00"
+      "title": "現場のルールを伝えたのに、開発がやり直しになる理由",
+      "url": "https://note.com/storevance/n/n593657035c3e",
+      "image": "https://assets.st-note.com/production/uploads/images/354656698/rectangle_large_type_2_bd6cdf85be303eef12c4c4bf2441a778.jpeg?width=800",
+      "date": "2026-12-24T08:34:10+09:00"
     },
     {
-      "title": "要望を全部かなえる開発が、あとで高くつく理由",
-      "url": "https://note.com/storevance/n/n7f566c277518",
-      "image": "https://assets.st-note.com/production/uploads/images/348311524/rectangle_large_type_2_fdc96dbbc746a703fa589271ed00c101.jpeg?width=800",
-      "date": "2026-12-12T08:24:40+09:00"
+      "title": "AI人材を採用するか外に頼むかは、「何カ月分の仕事があるか」で決める",
+      "url": "https://note.com/storevance/n/nf1d230e16c57",
+      "image": "https://assets.st-note.com/production/uploads/images/354111828/rectangle_large_type_2_9396fce867c2bb4cf17540a3c5141cd4.jpeg?width=800",
+      "date": "2026-12-23T08:33:14+09:00"
     },
     {
-      "title": "AI導入の試作が好評でも、安心できない理由",
-      "url": "https://note.com/storevance/n/n7da35851629a",
-      "image": "https://assets.st-note.com/production/uploads/images/347825371/rectangle_large_type_2_48e6273b4a5764daac601701c9d53183.jpeg?width=800",
-      "date": "2026-12-11T08:25:19+09:00"
+      "title": "AI開発を急いでも、データと権限の調整で何カ月も止まる理由",
+      "url": "https://note.com/storevance/n/n5aa8d40d2e89",
+      "image": "https://assets.st-note.com/production/uploads/images/353580468/rectangle_large_type_2_10ca475f94d42dad3f1b9c5224a9dc7d.jpeg?width=800",
+      "date": "2026-12-22T08:36:41+09:00"
     },
     {
-      "title": "AI導入が試作で止まる会社が、先に決めること",
-      "url": "https://note.com/storevance/n/n6d089eea3501",
-      "image": "https://assets.st-note.com/production/uploads/images/347336191/rectangle_large_type_2_4591b30352e4911ee1a851bf37cff870.jpeg?width=800",
-      "date": "2026-12-10T08:31:45+09:00"
+      "title": "現場と開発が離れたままでは、AI投資は成果にならない",
+      "url": "https://note.com/storevance/n/nb92bb5e12b82",
+      "image": "https://assets.st-note.com/production/uploads/images/353032819/rectangle_large_type_2_024212ae0b8eee1c3bd5196cb12492f0.jpeg?width=800",
+      "date": "2026-12-21T08:35:25+09:00"
     },
     {
-      "title": "社長の「手」を、役割ごとのAI秘書に分ける——私が毎日任せていること",
-      "url": "https://note.com/storevance/n/naa42b3576b11",
-      "image": "https://assets.st-note.com/production/uploads/images/346980619/rectangle_large_type_2_64e8052e850b1855cb12eb561c6aeb40.jpeg?width=800",
-      "date": "2026-12-09T13:43:24+09:00"
+      "title": "チャットAIは使われているのに、会社の業務が変わらない理由",
+      "url": "https://note.com/storevance/n/n647165dc6d02",
+      "image": "https://assets.st-note.com/production/uploads/images/352454121/rectangle_large_type_2_e2c4491deee312319b19c8a3ca19b2f4.jpeg?width=800",
+      "date": "2026-12-20T08:37:52+09:00"
     },
     {
-      "title": "AIに何を触らせるかは、つなぐ前に一文で決める——FDEが顧客の現場に入る前に書く「影響範囲」の一枚",
-      "url": "https://note.com/storevance/n/nfcbec68661e4",
-      "image": "https://assets.st-note.com/production/uploads/images/346856443/rectangle_large_type_2_fdc45bc4c33cf68d74fdc8706f941b75.jpeg?width=800",
-      "date": "2026-12-09T08:32:41+09:00"
+      "title": "AI活用の案は出るのに、最初にやる1件が決まらない理由",
+      "url": "https://note.com/storevance/n/n376854a92683",
+      "image": "https://assets.st-note.com/production/uploads/images/351925328/rectangle_large_type_2_35cd56bb6de95225f8ecd995df8642c1.jpeg?width=800",
+      "date": "2026-12-19T08:33:41+09:00"
     }
   ]
 }
