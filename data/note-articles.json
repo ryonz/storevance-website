@@ -2,6 +2,12 @@
   "account": "https://note.com/storevance",
   "articles": [
     {
+      "title": "現場のルールを伝えたのに、開発がやり直しになる理由",
+      "url": "https://note.com/storevance/n/n593657035c3e",
+      "image": "https://assets.st-note.com/production/uploads/images/354656698/rectangle_large_type_2_bd6cdf85be303eef12c4c4bf2441a778.jpeg?width=800",
+      "date": "2026-12-24T08:34:10+09:00"
+    },
+    {
       "title": "AI人材を採用するか外に頼むかは、「何カ月分の仕事があるか」で決める",
       "url": "https://note.com/storevance/n/nf1d230e16c57",
       "image": "https://assets.st-note.com/production/uploads/images/354111828/rectangle_large_type_2_9396fce867c2bb4cf17540a3c5141cd4.jpeg?width=800",
@@ -30,12 +36,6 @@
       "url": "https://note.com/storevance/n/n376854a92683",
       "image": "https://assets.st-note.com/production/uploads/images/351925328/rectangle_large_type_2_35cd56bb6de95225f8ecd995df8642c1.jpeg?width=800",
       "date": "2026-12-19T08:33:41+09:00"
-    },
-    {
-      "title": "「伴走します」で頼んだAI開発が、普通の受託と変わらない理由",
-      "url": "https://note.com/storevance/n/n6f59f3bc9cfe",
-      "image": "https://assets.st-note.com/production/uploads/images/351399483/rectangle_large_type_2_618bd57cf7e5ff9e41e763679d6f4f4b.jpeg?width=800",
-      "date": "2026-12-18T08:34:30+09:00"
     }
   ]
 }
