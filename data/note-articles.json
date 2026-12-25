@@ -2,6 +2,12 @@
   "account": "https://note.com/storevance",
   "articles": [
     {
+      "title": "優秀なエンジニアを入れたのに、AI開発の成果が見えない理由",
+      "url": "https://note.com/storevance/n/n86ebe5c0a3be",
+      "image": "https://assets.st-note.com/production/uploads/images/355216434/rectangle_large_type_2_4ea469b570e4a9d0ce73e50b8e1838f0.jpeg?width=800",
+      "date": "2026-12-25T08:35:52+09:00"
+    },
+    {
       "title": "現場のルールを伝えたのに、開発がやり直しになる理由",
       "url": "https://note.com/storevance/n/n593657035c3e",
       "image": "https://assets.st-note.com/production/uploads/images/354656698/rectangle_large_type_2_bd6cdf85be303eef12c4c4bf2441a778.jpeg?width=800",
@@ -30,12 +36,6 @@
       "url": "https://note.com/storevance/n/n647165dc6d02",
       "image": "https://assets.st-note.com/production/uploads/images/352454121/rectangle_large_type_2_e2c4491deee312319b19c8a3ca19b2f4.jpeg?width=800",
       "date": "2026-12-20T08:37:52+09:00"
-    },
-    {
-      "title": "AI活用の案は出るのに、最初にやる1件が決まらない理由",
-      "url": "https://note.com/storevance/n/n376854a92683",
-      "image": "https://assets.st-note.com/production/uploads/images/351925328/rectangle_large_type_2_35cd56bb6de95225f8ecd995df8642c1.jpeg?width=800",
-      "date": "2026-12-19T08:33:41+09:00"
     }
   ]
 }
