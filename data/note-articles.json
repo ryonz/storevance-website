@@ -2,6 +2,12 @@
   "account": "https://note.com/storevance",
   "articles": [
     {
+      "title": "AIの効果は、導入前に測っていなければ説明できない",
+      "url": "https://note.com/storevance/n/n4c5d603ef614",
+      "image": "https://assets.st-note.com/production/uploads/images/357548475/rectangle_large_type_2_989101ff02f9639c2a98a2a3679576a9.jpeg?width=800",
+      "date": "2026-12-29T08:33:21+09:00"
+    },
+    {
       "title": "AI開発が遅れるのは、つくる時間より「答え待ち」の時間",
       "url": "https://note.com/storevance/n/na97774856834",
       "image": "https://assets.st-note.com/production/uploads/images/356968515/rectangle_large_type_2_d948a135a09b00093268d403d5f66401.jpeg?width=800",
@@ -30,12 +36,6 @@
       "url": "https://note.com/storevance/n/n593657035c3e",
       "image": "https://assets.st-note.com/production/uploads/images/354656698/rectangle_large_type_2_bd6cdf85be303eef12c4c4bf2441a778.jpeg?width=800",
       "date": "2026-12-24T08:34:10+09:00"
-    },
-    {
-      "title": "AI人材を採用するか外に頼むかは、「何カ月分の仕事があるか」で決める",
-      "url": "https://note.com/storevance/n/nf1d230e16c57",
-      "image": "https://assets.st-note.com/production/uploads/images/354111828/rectangle_large_type_2_9396fce867c2bb4cf17540a3c5141cd4.jpeg?width=800",
-      "date": "2026-12-23T08:33:14+09:00"
     }
   ]
 }
