@@ -2,6 +2,12 @@
   "account": "https://note.com/storevance",
   "articles": [
     {
+      "title": "AIがすぐ古くなると心配な会社が、今から始められること",
+      "url": "https://note.com/storevance/n/n637f16caa9fb",
+      "image": "https://assets.st-note.com/production/uploads/images/358157026/rectangle_large_type_2_0af8553a2dadc2f5046d9cb52504c91e.jpeg?width=800",
+      "date": "2026-12-30T08:34:01+09:00"
+    },
+    {
       "title": "AIの効果は、導入前に測っていなければ説明できない",
       "url": "https://note.com/storevance/n/n4c5d603ef614",
       "image": "https://assets.st-note.com/production/uploads/images/357548475/rectangle_large_type_2_989101ff02f9639c2a98a2a3679576a9.jpeg?width=800",
@@ -30,12 +36,6 @@
       "url": "https://note.com/storevance/n/n86ebe5c0a3be",
       "image": "https://assets.st-note.com/production/uploads/images/355216434/rectangle_large_type_2_4ea469b570e4a9d0ce73e50b8e1838f0.jpeg?width=800",
       "date": "2026-12-25T08:35:52+09:00"
-    },
-    {
-      "title": "現場のルールを伝えたのに、開発がやり直しになる理由",
-      "url": "https://note.com/storevance/n/n593657035c3e",
-      "image": "https://assets.st-note.com/production/uploads/images/354656698/rectangle_large_type_2_bd6cdf85be303eef12c4c4bf2441a778.jpeg?width=800",
-      "date": "2026-12-24T08:34:10+09:00"
     }
   ]
 }
