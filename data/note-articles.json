@@ -2,6 +2,12 @@
   "account": "https://note.com/storevance",
   "articles": [
     {
+      "title": "AIを売る会社のエンジニアに、何をつくるかまで任せない",
+      "url": "https://note.com/storevance/n/nfbbfe5de48f5",
+      "image": "https://assets.st-note.com/production/uploads/images/359557751/rectangle_large_type_2_397a41449677212dc6fdbbd1098321c8.jpeg?width=800",
+      "date": "2027-01-01T08:29:08+09:00"
+    },
+    {
       "title": "既製のAIで足りるのか、専用に開発すべきか",
       "url": "https://note.com/storevance/n/nc06089976419",
       "image": "https://assets.st-note.com/production/uploads/images/358799421/rectangle_large_type_2_c1b970562121a6c9f24ec39e0dced204.jpeg?width=800",
@@ -30,12 +36,6 @@
       "url": "https://note.com/storevance/n/n9b5e2af1bbb8",
       "image": "https://assets.st-note.com/production/uploads/images/356367042/rectangle_large_type_2_d9fab0355cf23361c6d5a2ae9f7135c1.jpeg?width=800",
       "date": "2026-12-27T08:33:22+09:00"
-    },
-    {
-      "title": "AI開発を外に頼むとき、見積もりより先に決める5つのこと",
-      "url": "https://note.com/storevance/n/n3f4daed9bfc0",
-      "image": "https://assets.st-note.com/production/uploads/images/355794387/rectangle_large_type_2_5823640f01a0e62fc63e9228d7d5df80.jpeg?width=800",
-      "date": "2026-12-26T08:28:48+09:00"
     }
   ]
 }
