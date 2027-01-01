@@ -2,6 +2,12 @@
   "account": "https://note.com/storevance",
   "articles": [
     {
+      "title": "経営層と現場で、AIへの期待がずれたまま進めない",
+      "url": "https://note.com/storevance/n/ndbc6f55f4ec9",
+      "image": "https://assets.st-note.com/production/uploads/images/360175960/rectangle_large_type_2_8d34ddc8bcd2987122dae42488696c12.jpeg?width=800",
+      "date": "2027-01-02T08:35:04+09:00"
+    },
+    {
       "title": "AIを売る会社のエンジニアに、何をつくるかまで任せない",
       "url": "https://note.com/storevance/n/nfbbfe5de48f5",
       "image": "https://assets.st-note.com/production/uploads/images/359557751/rectangle_large_type_2_397a41449677212dc6fdbbd1098321c8.jpeg?width=800",
@@ -30,12 +36,6 @@
       "url": "https://note.com/storevance/n/na97774856834",
       "image": "https://assets.st-note.com/production/uploads/images/356968515/rectangle_large_type_2_d948a135a09b00093268d403d5f66401.jpeg?width=800",
       "date": "2026-12-28T08:39:15+09:00"
-    },
-    {
-      "title": "仕様どおりに完成したのに、現場が使わないAI",
-      "url": "https://note.com/storevance/n/n9b5e2af1bbb8",
-      "image": "https://assets.st-note.com/production/uploads/images/356367042/rectangle_large_type_2_d9fab0355cf23361c6d5a2ae9f7135c1.jpeg?width=800",
-      "date": "2026-12-27T08:33:22+09:00"
     }
   ]
 }
